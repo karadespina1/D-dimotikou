@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Το ταξίδι στη Χώρα του Υπολογιστή</title>
+<meta name="claude:search" content="Δέκα διαδραστικά παιχνίδια Πληροφορικής για τη Δ΄ Δημοτικού για το υλικό και το λογισμικό, πάνω σε ένα πολύχρωμο ταμπλό με διαδρομή σαν επιτραπέζιο. Οι μαθητές σέρνουν κάρτες σε κουτιά, ενώνουν με γραμμές, λύνουν κρυπτόλεξα και σταυρόλεξο, σπάνε δυαδικό κώδικα και ρυθμίζουν εικονική οθόνη, μαζεύοντας αστέρια. Παιδικό, παιχνιδιάρικο σχέδιο με ρομπότ οδηγό.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Noto+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8e6,#141a3a);--ink:light-dark(#1d2340,#f3f5ff);--card:light-dark(#ffffff,#1f2752);--soft:light-dark(#fff1c7,#262f63);--sky:#4cc3ff;--sun:#ffd23f;--coral:#ff6b5e;--mint:#22c98f;--grape:#8b5cf6;--orange:#ff9f1c;--sh:0 6px 0 light-dark(#1d234033,#00000066)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Comfortaa,"Noto Sans",sans-serif;line-height:1.1;margin:0}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:16px;border:3px solid var(--ink);color:#1d2340;font-weight:800;box-shadow:0 4px 0 var(--ink);transition:transform .1s}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid var(--grape);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--sky);color:#10204a;padding:22px 0 70px;position:relative;overflow:hidden}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;position:relative;z-index:1}
+header h1{font-size:clamp(30px,5.4vw,54px);color:#fff;text-shadow:3px 3px 0 #10204a,-1px -1px 0 #10204a,1px -1px 0 #10204a,-1px 1px 0 #10204a}
+header p{margin:10px 0 0;max-width:56ch;font-weight:700}
+.pill{display:inline-block;margin-top:14px;background:var(--sun);border:3px solid #10204a;border-radius:99px;padding:6px 16px;font-weight:800;box-shadow:0 4px 0 #10204a}
+.bot{width:clamp(120px,20vw,200px);animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.cloud{position:absolute;background:#fff;border-radius:99px;opacity:.85}
+.hill{position:absolute;left:-5%;right:-5%;bottom:-60px;height:110px;background:var(--mint);border-radius:50% 50% 0 0;border-top:4px solid #10204a}
+</style>
+<header>
+ <div class="cloud" style="width:140px;height:40px;top:24px;left:44%"></div>
+ <div class="cloud" style="width:90px;height:28px;top:90px;left:8%"></div>
+ <div class="hill"></div>
+ <div class="wrap">
+  <div>
+   <h1>Το ταξίδι στη Χώρα του Υπολογιστή</h1>
+   <p>Ο Μπιτάκης χρειάζεται βοήθεια! Πέρασε από τους 10 σταθμούς, λύσε τα παιχνίδια για το υλικό και το λογισμικό και μάζεψε αστέρια.</p>
+   <span class="pill" id="total">★ 0 / 30</span>
+  </div>
+  <svg class="bot" viewBox="0 0 200 230" aria-label="Το ρομπότ Μπιτάκης">
+   <line x1="100" y1="14" x2="100" y2="42" stroke="#10204a" stroke-width="7"/><circle cx="100" cy="14" r="11" fill="#ff6b5e" stroke="#10204a" stroke-width="4"/>
+   <rect x="28" y="42" width="144" height="104" rx="30" fill="#ffd23f" stroke="#10204a" stroke-width="5"/>
+   <rect x="48" y="60" width="104" height="66" rx="16" fill="#10204a"/>
+   <circle cx="78" cy="90" r="12" fill="#5df2c0"/><circle cx="122" cy="90" r="12" fill="#5df2c0"/>
+   <circle cx="82" cy="86" r="4" fill="#fff"/><circle cx="126" cy="86" r="4" fill="#fff"/>
+   <path d="M84 110 q16 12 32 0" stroke="#5df2c0" stroke-width="5" fill="none" stroke-linecap="round"/>
+   <circle cx="56" cy="128" r="0"/>
+   <rect x="12" y="78" width="16" height="34" rx="8" fill="#ff6b5e" stroke="#10204a" stroke-width="4"/><rect x="172" y="78" width="16" height="34" rx="8" fill="#ff6b5e" stroke="#10204a" stroke-width="4"/>
+   <rect x="50" y="152" width="100" height="66" rx="18" fill="#fff" stroke="#10204a" stroke-width="5"/>
+   <rect x="66" y="166" width="68" height="14" rx="7" fill="#4cc3ff"/>
+   <circle cx="76" cy="198" r="8" fill="#ff6b5e"/><circle cx="100" cy="198" r="8" fill="#ffd23f"/><circle cx="124" cy="198" r="8" fill="#22c98f"/>
+  </svg>
+ </div>
+</header>
+
+<style>
+#menu{padding:26px 16px 60px}
+.trophy{display:none;margin:0 auto 22px;max-width:760px;text-align:center;background:var(--sun);color:#1d2340;border:3px solid var(--ink);border-radius:22px;padding:16px;font-weight:800;font-size:19px;box-shadow:var(--sh)}
+.trophy.on{display:block}
+.map{position:relative;display:grid;gap:34px 10px;max-width:1080px;margin:0 auto}
+.road{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.stn{position:relative;display:grid;justify-items:center;gap:6px;text-align:center;background:none;border:0;box-shadow:none;color:var(--ink);padding:0}
+.stn:active{transform:none;box-shadow:none}
+.dot{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;font-size:44px;border:4px solid var(--ink);box-shadow:var(--sh);transition:transform .15s}
+.stn:hover .dot{transform:scale(1.08) rotate(-4deg)}
+.num{position:absolute;top:-6px;left:calc(50% + 26px);background:var(--card);border:3px solid var(--ink);border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-family:Comfortaa;font-size:15px}
+.stn b{font-family:Comfortaa;font-size:16px;line-height:1.2;max-width:15ch;background:var(--bg);border-radius:8px;padding:0 4px}
+.st{color:#f2b600;font-size:20px;letter-spacing:2px;-webkit-text-stroke:1px var(--ink);background:var(--bg);border-radius:8px;padding:0 4px}
+.st i{font-style:normal;color:transparent}
+.kind{font-size:13px;font-weight:700;opacity:.75;background:var(--bg);border-radius:8px;padding:0 4px}
+</style>
+<main id="menu">
+ <div class="trophy" id="trophy"></div>
+ <div class="map" id="map"><svg class="road" id="road"></svg></div>
+</main>
+
+<style>
+#play{display:none;padding:22px 16px 60px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.bar h2{font-size:clamp(22px,3.6vw,34px);flex:1 1 260px}
+.sm{background:var(--card);color:var(--ink);padding:0 14px}
+.bubble{display:flex;gap:12px;align-items:center;margin-bottom:18px}
+.bubble svg{flex:none;width:64px}
+.bubble p{margin:0;background:var(--card);border:3px solid var(--ink);border-radius:20px;padding:12px 16px;position:relative;font-weight:700;box-shadow:var(--sh)}
+.board{background:var(--card);border:3px solid var(--ink);border-radius:26px;padding:18px;box-shadow:var(--sh)}
+.hud{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-bottom:12px;font-weight:800}
+.hud span{background:var(--soft);border-radius:99px;padding:4px 14px}
+.shake{animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.pop{animation:pop .35s}
+@keyframes pop{50%{transform:scale(1.15)}}
+.go{background:var(--mint);padding:0 22px}
+.end{text-align:center;padding:24px 10px}
+.end .big{font-size:70px;color:#f2b600;-webkit-text-stroke:2px var(--ink);letter-spacing:6px}
+.end .big i{font-style:normal;color:transparent}
+.end h3{font-size:32px;margin:6px 0 8px}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:50;width:100%;height:100%}
+</style>
+<section id="play" aria-live="polite">
+ <div class="wrap">
+  <div class="bar">
+   <button class="sm" id="back">🗺️ Χάρτης</button>
+   <h2 id="gt"></h2>
+   <button class="sm" id="speak" aria-label="Άκουσε τις οδηγίες">🔊</button>
+  </div>
+  <div id="stage"></div>
+ </div>
+</section>
+<canvas id="fx"></canvas>
+
+<style>
+/* σύρε και άφησε */
+.tray{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;min-height:64px;padding:12px;border:3px dashed var(--ink);border-radius:20px;background:var(--soft);margin-bottom:16px}
+.chip{touch-action:none;user-select:none;-webkit-user-select:none;background:var(--card);color:var(--ink);border:3px solid var(--ink);border-radius:16px;padding:8px 14px;font-weight:800;cursor:grab;box-shadow:0 4px 0 var(--ink);display:flex;gap:8px;align-items:center;max-width:100%}
+.chip .e{font-size:28px;flex:none}
+.chip.sel{outline:4px solid var(--grape);outline-offset:2px}
+.ghost{position:fixed;z-index:60;pointer-events:none;transform:translate(-50%,-50%) rotate(-4deg);opacity:.95}
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.bin{border:3px solid var(--ink);border-radius:22px;padding:10px;min-height:140px;display:flex;flex-direction:column;gap:6px;transition:transform .15s;box-shadow:var(--sh);color:#1d2340}
+.bin.hot{transform:scale(1.04)}
+.bin h3{font-size:16px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.bin h3 span{font-size:34px}
+.bin .in{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}
+.bin .in em{font-style:normal;font-size:13px;font-weight:700;background:#fffc;border-radius:10px;padding:2px 8px}
+</style>
+
+<style>
+/* γραμμές */
+.lines{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px clamp(40px,12vw,140px)}
+.lines svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.col{display:grid;gap:10px;align-content:start}
+.it{touch-action:none;user-select:none;-webkit-user-select:none;position:relative;background:var(--soft);color:var(--ink);border:3px solid var(--ink);border-radius:16px;padding:8px 12px;font-weight:700;cursor:pointer;min-height:56px;display:flex;align-items:center;gap:8px;font-size:15px}
+.it .e{font-size:26px;flex:none}
+@media(max-width:520px){.it{font-size:13px;padding:6px 8px;gap:4px}.it .e{font-size:20px}.lines{column-gap:34px}}
+.it::after{content:"";position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--ink);transform:translateY(-50%)}
+.L .it{padding-right:16px}.R .it{padding-left:16px}.L .it::after{right:-10px}.R .it::after{left:-10px}
+.it.sel{outline:4px solid var(--grape)}
+.it.done{background:var(--mint);color:#1d2340}
+</style>
+
+<style>
+/* κρυπτόλεξο */
+.ws{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:760px){.ws{grid-template-columns:minmax(0,1fr)}}
+.grid{display:grid;gap:3px;touch-action:none;user-select:none;-webkit-user-select:none;width:min(100%,520px);margin:0 auto}
+.cell{aspect-ratio:1;display:grid;place-items:center;font-weight:800;font-size:clamp(14px,3.4vw,22px);background:var(--soft);border-radius:8px;cursor:pointer}
+.cell.on{background:var(--sun);color:#1d2340}
+.cell.start{outline:3px solid var(--grape)}
+.wl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.wl li{border:3px solid var(--ink);border-radius:14px;padding:8px 12px;font-weight:700;display:flex;gap:10px;align-items:center;background:var(--card)}
+.wl li .e{font-size:24px;flex:none}
+.wl li.f{text-decoration:line-through;opacity:.75}
+.wl li small{display:block;font-weight:500}
+.wl .ans{font-family:ui-monospace,monospace;letter-spacing:3px;font-weight:800}
+</style>
+
+<style>
+/* σταυρόλεξο */
+.cw{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:760px){.cw{grid-template-columns:minmax(0,1fr)}}
+.xg{display:grid;gap:2px;width:min(100%,480px);margin:0 auto}
+.xg div{aspect-ratio:1;position:relative}
+.xg input{width:100%;height:100%;border:2px solid var(--ink);border-radius:6px;text-align:center;font:800 clamp(14px,3.2vw,20px) "Noto Sans",sans-serif;text-transform:uppercase;padding:0;background:#fff;color:#1d2340}
+.xg input.ok{background:var(--mint)}
+.xg input.no{background:#ffc9c4}
+.xg sup{position:absolute;top:1px;left:3px;font-size:10px;font-weight:800;z-index:1;pointer-events:none;color:#1d2340}
+.clues{display:grid;gap:8px}
+.clues p{margin:0;padding:8px 12px;border-radius:12px;background:var(--soft);font-weight:600}
+.clues p.ok{background:var(--mint);color:#1d2340}
+.pad{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+.pad button{min-width:44px;padding:0 8px;background:var(--sun)}
+</style>
+
+<style>
+/* κώδικας */
+.word{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:8px 0 18px}
+.slot{display:grid;justify-items:center;gap:6px}
+.slot code{font:800 15px ui-monospace,monospace;background:#10204a;color:#5df2c0;border-radius:8px;padding:4px 8px}
+.slot div{width:54px;height:54px;border:3px dashed var(--ink);border-radius:14px;display:grid;place-items:center;font:800 28px Comfortaa}
+.slot div.f{border-style:solid;background:var(--mint);color:#1d2340}
+.slot div.nx{border-color:var(--grape);border-width:4px}
+.keys{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px}
+.keys button{display:grid;padding:4px;background:var(--sun);line-height:1.1}
+.keys button b{font:800 22px Comfortaa}
+.keys button small{font:700 12px ui-monospace,monospace}
+</style>
+
+<style>
+/* ρυθμίσεις */
+.sim{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px}
+@media(max-width:760px){.sim{grid-template-columns:minmax(0,1fr)}}
+.mon{background:#10204a;border-radius:20px;padding:12px 12px 16px;border:3px solid var(--ink)}
+.desk{aspect-ratio:16/10;border-radius:8px;position:relative;overflow:hidden;transition:background .3s,filter .3s}
+.icons{display:grid;grid-template-columns:repeat(auto-fill,minmax(4.6em,1fr));gap:.5em;padding:.6em;color:#fff;text-align:center;font-weight:700;text-shadow:0 1px 2px #0008}
+.icons span{display:block;font-size:2em}
+.tb{position:absolute;left:0;right:0;bottom:0;height:13%;display:flex;align-items:center;gap:.6em;padding:0 .8em}
+.tb b{background:var(--coral);color:#fff;border-radius:6px;padding:0 .5em}
+.rl{color:#cfe3ff;font-size:14px;text-align:center;margin-top:6px;font-weight:700}
+.panel{background:var(--soft);border:3px solid var(--ink);border-radius:20px;padding:16px;display:grid;gap:14px;align-content:start}
+.sw{display:flex;gap:8px;flex-wrap:wrap}
+.sw button{width:48px;height:48px;border-radius:50%;padding:0}
+.sw button[aria-pressed=true]{outline:4px solid var(--grape);outline-offset:2px}
+input[type=range]{width:100%;accent-color:var(--grape);height:34px}
+select{font:inherit;font-size:16px;min-height:44px;border-radius:12px;padding:0 10px;border:3px solid var(--ink);background:var(--card);color:var(--ink);width:100%}
+.mis{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:6px}
+.mis li{padding:8px 12px;border-radius:14px;background:var(--soft);font-weight:600}
+.mis li.now{background:var(--sun);color:#1d2340;font-weight:800;border:3px solid var(--ink)}
+.mis li.d{text-decoration:line-through;opacity:.6}
+</style>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const COL=['#ff6b5e','#ffd23f','#22c98f','#8b5cf6','#ff9f1c','#4cc3ff'];
+const AB='ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ';
+const code=ch=>(AB.indexOf(ch)+1).toString(2).padStart(5,'0');
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace('Σ','Σ');
+
+/* ---------- ΔΕΔΟΜΕΝΑ (Πληροφορική Δ΄ Δημοτικού, Ενότητα 2) ---------- */
+const G=[
+{k:'drag',e:'🧰',t:'Βάλε τα στο σωστό κουτί',kind:'Σύρε και άφησε',
+ intro:'Υλικό είναι ό,τι αγγίζεις. Λογισμικό είναι οι εφαρμογές και το λειτουργικό σύστημα. Σύρε κάθε κάρτα στο σωστό κουτί!',
+ bins:[['🔧','Υλικό'],['🧩','Εφαρμογή'],['🚀','Λειτουργικό σύστημα']],
+ items:[['⌨️','Πληκτρολόγιο',0],['🖥️','Οθόνη',0],['🖱️','Ποντίκι',0],['📷','Κάμερα',0],['📶','Δρομολογητής',0],['🔑','Μνήμη φλας',0],
+ ['🐱','Scratch',1],['🦊','Firefox',1],['🎨','TuxPaint',1],['🧮','Calc',1],
+ ['🪟','Windows',2],['🐧','Linux',2],['🤖','Android',2],['📱','iOS',2]]},
+
+{k:'lines',e:'🤝',t:'Υλικό και λογισμικό μαζί',kind:'Αντιστοίχιση με γραμμές',
+ intro:'Για κάθε εργασία το υλικό συνεργάζεται με το λογισμικό. Ένωσε κάθε εργασία με τη σωστή ομάδα!',
+ pairs:[['📸','Βγάζω φωτογραφία','Κάμερα + εφαρμογή κάμερας'],['🎙️','Ηχογραφώ μια παροιμία','Μικρόφωνο + εφαρμογή ηχογράφησης'],
+ ['📝','Γράφω μια έκθεση','Πληκτρολόγιο + επεξεργαστής κειμένου'],['🖌️','Ζωγραφίζω','Ποντίκι + TuxPaint'],
+ ['🌐','Μπαίνω σε μια ιστοσελίδα','Δρομολογητής + φυλλομετρητής'],['📊','Κάνω πράξεις σε πίνακα','Πληκτρολόγιο + υπολογιστικό φύλλο']]},
+
+{k:'drag',e:'📚',t:'Τα ράφια των εφαρμογών',kind:'Σύρε και άφησε',
+ intro:'Οι εφαρμογές χωρίζονται σε κατηγορίες ανάλογα με τον σκοπό τους. Βάλε κάθε εφαρμογή στο σωστό ράφι!',
+ bins:[['🧩','Προγραμματισμός'],['🌐','Φυλλομετρητής'],['🎨','Ζωγραφική'],['📝','Επεξεργασία κειμένου'],['📽️','Παρουσιάσεις'],['🧮','Υπολογιστικά φύλλα']],
+ items:[['🐣','ScratchJr',0],['🔌','MakeCode micro:bit',0],['🦊','Firefox',1],['🌍','Edge',1],['🐧','TuxPaint',2],['🖍️','Ζωγραφική',2],
+ ['📄','Writer',3],['📘','Word',3],['🎞️','Impress',4],['📽️','PowerPoint',4],['🧮','Calc',5],['📈','Excel',5]]},
+
+{k:'ws',e:'🔍',t:'Κρυπτόλεξο συσκευών',kind:'Κρυπτόλεξο',
+ intro:'Στο κρυπτόλεξο κρύβονται 7 μέρη του υλικού. Σύρε το δάχτυλο ή το ποντίκι πάνω στα γράμματα. Μπορείς και να πατήσεις το πρώτο και μετά το τελευταίο γράμμα.',
+ size:10,dirs:[[0,1],[1,0]],
+ words:[['🖥️','ΟΘΟΝΗ'],['🖱️','ΠΟΝΤΙΚΙ'],['📷','ΚΑΜΕΡΑ'],['🔊','ΗΧΕΙΑ'],['🎙️','ΜΙΚΡΟΦΩΝΟ'],['🖨️','ΕΚΤΥΠΩΤΗΣ'],['💽','ΔΙΣΚΟΣ']]},
+
+{k:'lines',e:'💾',t:'Πού φυλάω τα αρχεία μου;',kind:'Αντιστοίχιση με γραμμές',
+ intro:'Ένωσε κάθε μέσο αποθήκευσης με αυτό που το περιγράφει!',
+ pairs:[['🗄️','Δίσκος αποθήκευσης','Είναι μέσα στον υπολογιστή και χωράει πολλά GB'],['🔑','Μνήμη φλας','Μικρή και φτηνή, για να μεταφέρω αρχεία'],
+ ['🎴','Κάρτα μνήμης','Μπαίνει σε κάμερες και κινητά τηλέφωνα'],['☁️','Νέφος (cloud)','Τα αρχεία μου σε υπολογιστή του διαδικτύου, με κωδικό'],
+ ['⚡','Δίσκος SSD','Λειτουργεί πιο γρήγορα από τον δίσκο HDD'],['🛟','Αντίγραφο ασφαλείας','Με σώζει αν χαλάσει το μέσο αποθήκευσης']]},
+
+{k:'drag',e:'💻',t:'Ποιον υπολογιστή να διαλέξω;',kind:'Σύρε και άφησε',
+ intro:'Κάθε παιδί έχει διαφορετική ανάγκη. Σύρε την ανάγκη στον υπολογιστή που ταιριάζει!',
+ bins:[['🖥️','Υπολογιστής γραφείου'],['💻','Φορητός υπολογιστής'],['📲','Ταμπλέτα'],['📱','Έξυπνο κινητό'],['⌚','Φορετή συσκευή']],
+ items:[['🎨','Μεγάλη οθόνη για ζωγραφική στο σπίτι',0],['🎮','Παιχνίδι με ποντίκι, ηχεία και μεγάλη οθόνη στο γραφείο',0],
+ ['🎒','Κανονικό πληκτρολόγιο, αλλά να τον παίρνω στο σχολείο',1],
+ ['📖','Οθόνη αφής, μεγαλύτερη από κινητό, για βιβλία στο ταξίδι',2],
+ ['🤳','Πολύ μικρό, χωράει στην τσέπη και τηλεφωνεί',3],
+ ['🏃','Το φοράω στο χέρι και μετράει τα βήματά μου',4],['🕶️','Γυαλιά που δείχνουν πληροφορίες',4]]},
+
+{k:'cw',e:'✏️',t:'Σταυρόλεξο λογισμικού',kind:'Σταυρόλεξο',
+ intro:'Διάβασε τα στοιχεία και γράψε τις λέξεις στο σταυρόλεξο. Μπορείς να γράψεις με το πληκτρολόγιο ή με τα κουμπιά των γραμμάτων. Τα πράσινα κουτάκια είναι σωστά!',
+ rows:12,cols:11,
+ words:[[5,2,'a','ΛΟΓΙΣΜΙΚΟ','Τα προγράμματα και οι εφαρμογές του υπολογιστή (software).'],
+ [0,3,'d','ΕΦΑΡΜΟΓΗ','Με αυτήν κάνουμε μια εργασία, π.χ. γράφουμε ή ζωγραφίζουμε (app).'],
+ [4,7,'d','ΕΜΠΟΡΙΚΟ','Το λογισμικό που πωλείται λέγεται … λογισμικό.'],
+ [11,0,'a','ΕΛΕΥΘΕΡΟ','Το λογισμικό που παρέχεται δωρεάν λέγεται … λογισμικό.'],
+ [5,5,'d','ΙΟΣ','Κακόβουλο λογισμικό, αλλιώς virus.'],
+ [1,10,'d','ΥΛΙΚΟ','Τα μέρη του υπολογιστή που μπορούμε να αγγίξουμε (hardware).']]},
+
+{k:'code',e:'🔐',t:'Σπάσε τον κώδικα',kind:'Αποκωδικοποίηση',
+ intro:'Ο υπολογιστής αποθηκεύει τα πάντα με 0 και 1. Βρες το γράμμα για κάθε κωδικό και πάτησέ το στα κουμπιά. Έτσι ανοίγει το χρηματοκιβώτιο!',
+ words:['ΥΛΙΚΟ','ΟΘΟΝΗ','ΚΑΜΕΡΑ','ΜΝΗΜΗ']},
+
+{k:'sim',e:'⚙️',t:'Ρύθμισε την οθόνη',kind:'Προσομοίωση',
+ intro:'Με την εφαρμογή «Ρυθμίσεις» του λειτουργικού συστήματος αλλάζουμε την εμφάνιση και την οθόνη. Κάνε τις αποστολές με τη σειρά!'},
+
+{k:'ws',e:'🛡️',t:'Το μυστικό κρυπτόλεξο',kind:'Κρυπτόλεξο με γρίφους',
+ intro:'Τώρα οι λέξεις είναι μυστικές! Διάβασε τον γρίφο, σκέψου τη λέξη και βρες την στο κρυπτόλεξο. Οι λέξεις πάνε δεξιά, κάτω ή διαγώνια.',
+ size:10,dirs:[[0,1],[1,0],[1,1]],hide:true,
+ words:[['🦠','ΙΟΣ','Κακόβουλο λογισμικό'],['☁️','ΝΕΦΟΣ','Εκεί αποθηκεύω αρχεία στο διαδίκτυο'],['🧱','ΤΕΙΧΟΣ','… προστασίας (firewall)'],
+ ['🛟','ΑΝΤΙΓΡΑΦΟ','… ασφαλείας, αν χαλάσει ο δίσκος'],['⚙️','ΡΥΘΜΙΣΕΙΣ','Εφαρμογή για να αλλάξω φόντο και οθόνη'],['🔍','ΑΝΑΛΥΣΗ','Πόσα εικονοστοιχεία έχει η οθόνη'],['🔑','ΚΩΔΙΚΟΣ','Μαζί με το όνομα χρήστη, για να μπω στο νέφος']]}
+];
+
+/* ---------- αποθήκευση, ήχοι, φωνή, κομφετί ---------- */
+let stars={};try{stars=JSON.parse(localStorage.getItem('ylk2')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('ylk2',JSON.stringify(stars))}catch(e){}};
+const starStr=n=>'★'.repeat(n)+'<i>'+'★'.repeat(3-n)+'</i>';
+let ac;
+const tone=(fs,type,d=.12)=>{try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();fs.forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*d;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+d*1.6);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d*1.7)})}catch(e){}};
+const yes=()=>tone([660,880],'triangle',.09),no=()=>tone([260,200],'square',.12),win=()=>tone([523,659,784,1046],'triangle',.13);
+let toSay='';
+const say=t=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='el-GR';u.rate=.95;speechSynthesis.speak(u)}catch(e){}};
+const confetti=()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=$('#fx'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+ const P=Array.from({length:140},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.5,v:2+Math.random()*4,s:6+Math.random()*8,r:Math.random()*6,c:COL[Math.random()*6|0]}));let n=0;
+ const f=()=>{x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.y+=p.v;p.r+=.1;x.save();x.translate(p.x+Math.sin(p.r)*10,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);x.restore()});if(++n<150)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)};f()};
+const shake=el=>{el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake')};
+const bot='<svg viewBox="0 0 200 150"><rect x="28" y="12" width="144" height="104" rx="30" fill="#ffd23f" stroke="#10204a" stroke-width="6"/><rect x="48" y="30" width="104" height="66" rx="16" fill="#10204a"/><circle cx="78" cy="60" r="12" fill="#5df2c0"/><circle cx="122" cy="60" r="12" fill="#5df2c0"/><path d="M84 80 q16 12 32 0" stroke="#5df2c0" stroke-width="5" fill="none"/></svg>';
+
+/* ---------- ΧΑΡΤΗΣ ---------- */
+function layout(){
+ const m=$('#map'),w=m.clientWidth,cols=w>820?5:w>520?3:2;
+ m.style.gridTemplateColumns=`repeat(${cols},minmax(0,1fr))`;
+ $$('.stn').forEach((s,i)=>{const r=Math.floor(i/cols),c=i%cols;s.style.gridRow=r+1;s.style.gridColumn=(r%2?cols-c:c+1)});
+ const box=m.getBoundingClientRect(),pts=$$('.stn .dot').map(d=>{const b=d.getBoundingClientRect();return[b.left-box.left+b.width/2,b.top-box.top+b.height/2]});
+ const dd='M'+pts.map(p=>p.join(' ')).join(' L');
+ $('#road').innerHTML=`<path d="${dd}" stroke="#1d2340" stroke-width="30" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity=".9"/><path d="${dd}" stroke="#ffd23f" stroke-width="4" stroke-dasharray="14 12" fill="none" stroke-linejoin="round"/>`;
+}
+function menu(){
+ $('#play').style.display='none';$('#menu').style.display='block';
+ const m=$('#map');m.querySelectorAll('.stn').forEach(s=>s.remove());
+ m.insertAdjacentHTML('beforeend',G.map((g,i)=>`<button class="stn" data-i="${i}"><span class="dot" style="background:${COL[i%6]}">${g.e}</span><span class="num">${i+1}</span><b>${esc(g.t)}</b><span class="kind">${esc(g.kind)}</span><span class="st">${starStr(stars[i]||0)}</span></button>`).join(''));
+ layout();
+ const tot=Object.values(stars).reduce((a,b)=>a+b,0),done=Object.keys(stars).length;
+ $('#total').textContent=`★ ${tot} / 30 αστέρια`;
+ const tr=$('#trophy');tr.classList.toggle('on',done===10);
+ tr.textContent=done===10?`🏆 Τα κατάφερες! Πέρασες και από τους 10 σταθμούς με ${tot} από 30 αστέρια.${tot<30?' Ξαναπαίξε όποιον σταθμό θέλεις για να τα μαζέψεις όλα!':' Είσαι αληθινός ειδικός του υλικού και του λογισμικού!'}`:'';
+ try{speechSynthesis.cancel()}catch(e){}
+}
+new ResizeObserver(()=>{if($('#menu').style.display!=='none')layout()}).observe($('#map'));
+
+/* ---------- ΚΟΙΝΑ ---------- */
+let gi,miss,cleanup=()=>{};
+function start(i){
+ cleanup();cleanup=()=>{};gi=i;miss=0;const g=G[i];
+ $('#menu').style.display='none';$('#play').style.display='block';scrollTo(0,0);
+ $('#gt').textContent=`${g.e} ${i+1}. ${g.t}`;toSay=g.intro;
+ $('#stage').innerHTML=`<div class="bubble">${bot}<p>${esc(g.intro)}</p></div><div class="board" id="bd"></div>`;
+ ({drag,lines,ws,cw,code:codeGame,sim})[g.k](g,$('#bd'));
+}
+function hud(el,left,total){el.querySelector('.hud').innerHTML=`<span>Έμειναν: ${left}</span><span>Λάθη: ${miss}</span>`}
+function finish(total,extraMsg){
+ cleanup();cleanup=()=>{};
+ const r=miss/Math.max(total,1),s=r<=.1?3:r<=.4?2:1;
+ stars[gi]=Math.max(stars[gi]||0,s);save();
+ const msg=['','Καλή προσπάθεια!','Πολύ καλά!','Τέλεια δουλειά!'][s];
+ toSay=msg+' Κέρδισες '+s+(s===1?' αστέρι.':' αστέρια.');
+ win();confetti();
+ $('#bd').innerHTML=`<div class="end"><div class="big">${starStr(s)}</div><h3>${msg}</h3><p>${extraMsg||`Τελείωσες με ${miss} ${miss===1?'λάθος':'λάθη'}.`}</p>
+ <div class="row"><button class="sm" id="again">🔄 Ξανά</button>${gi<9?'<button class="go" id="next">Επόμενος σταθμός ➜</button>':''}<button class="sm" id="home">🗺️ Χάρτης</button></div></div>`;
+ $('#again').onclick=()=>start(gi);$('#home').onclick=menu;if(gi<9)$('#next').onclick=()=>start(gi+1);
+}
+
+/* ---------- 1. ΣΥΡΕ ΚΑΙ ΑΦΗΣΕ ---------- */
+function drag(g,bd){
+ const items=sh(g.items);let left=items.length,sel=null;
+ bd.innerHTML=`<div class="hud"></div><div class="tray" id="tray">${items.map((it,i)=>`<div class="chip" data-i="${i}" tabindex="0"><span class="e">${it[0]}</span>${esc(it[1])}</div>`).join('')}</div>
+ <div class="bins">${g.bins.map((b,i)=>`<div class="bin" data-b="${i}" style="background:${COL[i%6]}"><h3><span>${b[0]}</span>${esc(b[1])}</h3><div class="in"></div></div>`).join('')}</div>`;
+ hud(bd,left);
+ const drop=(chip,bin)=>{
+  const it=items[+chip.dataset.i];
+  if(+bin.dataset.b===it[2]){yes();chip.remove();bin.querySelector('.in').insertAdjacentHTML('beforeend',`<em>${it[0]} ${esc(it[1])}</em>`);bin.classList.add('pop');setTimeout(()=>bin.classList.remove('pop'),400);left--;}
+  else{no();miss++;shake(chip);shake(bin)}
+  sel=null;$$('.chip').forEach(c=>c.classList.remove('sel'));hud(bd,left);
+  if(!left)setTimeout(()=>finish(items.length),500);
+ };
+ let gh=null,src=null,sx=0,sy=0,moved=false,hot=null;
+ const binAt=(x,y)=>{const el=document.elementFromPoint(x,y);return el&&el.closest('.bin')};
+ bd.querySelector('#tray').addEventListener('pointerdown',e=>{
+  const c=e.target.closest('.chip');if(!c)return;src=c;sx=e.clientX;sy=e.clientY;moved=false;c.setPointerCapture(e.pointerId);
+ });
+ bd.addEventListener('pointermove',e=>{
+  if(!src)return;
+  if(!moved&&Math.hypot(e.clientX-sx,e.clientY-sy)>6){moved=true;gh=src.cloneNode(true);gh.classList.add('ghost');document.body.append(gh);src.style.opacity=.3}
+  if(moved){gh.style.left=e.clientX+'px';gh.style.top=e.clientY+'px';const b=binAt(e.clientX,e.clientY);if(hot!==b){hot&&hot.classList.remove('hot');hot=b;hot&&hot.classList.add('hot')}}
+ });
+ const up=e=>{
+  if(!src)return;const c=src;src=null;
+  if(moved){gh.remove();gh=null;c.style.opacity='';hot&&hot.classList.remove('hot');hot=null;const b=binAt(e.clientX,e.clientY);if(b)drop(c,b)}
+  else{$$('.chip').forEach(x=>x.classList.remove('sel'));sel=c;c.classList.add('sel');toSay='Τώρα πάτησε το σωστό κουτί.'}
+ };
+ bd.addEventListener('pointerup',up);bd.addEventListener('pointercancel',()=>{if(gh)gh.remove();if(src)src.style.opacity='';src=null;gh=null});
+ bd.querySelectorAll('.bin').forEach(b=>b.addEventListener('click',()=>{if(sel&&sel.isConnected)drop(sel,b)}));
+ bd.addEventListener('keydown',e=>{const c=e.target.closest('.chip');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();$$('.chip').forEach(x=>x.classList.remove('sel'));sel=c;c.classList.add('sel')}});
+ cleanup=()=>{if(gh)gh.remove()};
+}
+
+/* ---------- 2. ΓΡΑΜΜΕΣ ---------- */
+function lines(g,bd){
+ const P=sh(g.pairs).slice(0,6),R=sh(P.map((p,i)=>i));let left=P.length,a=null,done=[];
+ bd.innerHTML=`<div class="hud"></div><div class="lines" id="ln"><svg id="lsv"></svg>
+ <div class="col L">${P.map((p,i)=>`<div class="it" data-l="${i}"><span class="e">${p[0]}</span>${esc(p[1])}</div>`).join('')}</div>
+ <div class="col R">${R.map(i=>`<div class="it" data-r="${i}">${esc(P[i][2])}</div>`).join('')}</div></div>`;
+ hud(bd,left);
+ const ln=$('#ln'),sv=$('#lsv');
+ const pt=(el,side)=>{const b=el.getBoundingClientRect(),o=ln.getBoundingClientRect();return[side?b.left-o.left-2:b.right-o.left+2,b.top-o.top+b.height/2]};
+ const draw=(tmp)=>{sv.innerHTML=done.map((i,n)=>{const p=pt(ln.querySelector(`[data-l="${i}"]`),0),q=pt(ln.querySelector(`[data-r="${i}"]`),1);return`<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${COL[n%6]}" stroke-width="7" stroke-linecap="round"/>`}).join('')+(tmp||'')};
+ const ro=new ResizeObserver(()=>draw());ro.observe(ln);
+ const test=(l,r)=>{
+  const i=+l.dataset.l;
+  if(i===+r.dataset.r){yes();done.push(i);l.classList.add('done');r.classList.add('done');left--}
+  else{no();miss++;shake(l);shake(r)}
+  l.classList.remove('sel');a=null;draw();hud(bd,left);
+  if(!left)setTimeout(()=>finish(P.length),600);
+ };
+ let dragging=false,moved=false;
+ ln.addEventListener('pointerdown',e=>{
+  const it=e.target.closest('.it');if(!it||it.classList.contains('done'))return;
+  if(it.dataset.l!==undefined){$$('.L .it').forEach(x=>x.classList.remove('sel'));a=it;it.classList.add('sel');dragging=true;moved=false;ln.setPointerCapture(e.pointerId)}
+  else if(a){test(a,it)}
+ });
+ ln.addEventListener('pointermove',e=>{if(!dragging||!a)return;moved=true;const p=pt(a,0),o=ln.getBoundingClientRect();draw(`<line x1="${p[0]}" y1="${p[1]}" x2="${e.clientX-o.left}" y2="${e.clientY-o.top}" stroke="#8b5cf6" stroke-width="6" stroke-dasharray="8 8" stroke-linecap="round"/>`)});
+ ln.addEventListener('pointerup',e=>{
+  if(!dragging)return;dragging=false;draw();
+  if(!moved)return;
+  const el=document.elementFromPoint(e.clientX,e.clientY),r=el&&el.closest('.R .it');
+  if(r&&!r.classList.contains('done')&&a)test(a,r);
+ });
+ cleanup=()=>ro.disconnect();
+}
+
+/* ---------- 3. ΚΡΥΠΤΟΛΕΞΟ ---------- */
+function makeGrid(n,words,dirs){
+ for(let tries=0;tries<200;tries++){
+  const g=Array.from({length:n},()=>Array(n).fill('')),pl=[];let ok=true;
+  for(const w of sh(words)){
+   let put=false;
+   for(let t=0;t<300&&!put;t++){
+    const[dr,dc]=dirs[Math.random()*dirs.length|0],r=Math.random()*n|0,c=Math.random()*n|0;
+    const er=r+dr*(w.length-1),ec=c+dc*(w.length-1);if(er>=n||ec>=n)continue;
+    let fit=true;for(let k=0;k<w.length;k++){const x=g[r+dr*k][c+dc*k];if(x&&x!==w[k]){fit=false;break}}
+    if(!fit)continue;for(let k=0;k<w.length;k++)g[r+dr*k][c+dc*k]=w[k];pl.push({w,r,c,dr,dc});put=true;
+   }
+   if(!put){ok=false;break}
+  }
+  if(ok){for(const row of g)for(let c=0;c<n;c++)if(!row[c])row[c]=AB[Math.random()*AB.length|0];return{g,pl}}
+ }
+}
+function ws(g,bd){
+ const n=g.size,{g:grid,pl}=makeGrid(n,g.words.map(w=>w[1]),g.dirs);let left=pl.length,start=null,cur=[],drag=false;
+ const W=g.words;
+ bd.innerHTML=`<div class="hud"></div><div class="ws"><div class="grid" id="wg" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${grid.flat().map((ch,i)=>`<div class="cell" data-r="${i/n|0}" data-c="${i%n}">${ch}</div>`).join('')}</div>
+ <ul class="wl">${W.map((w,i)=>`<li data-w="${w[1]}"><span class="e">${w[0]}</span><span>${g.hide?`${esc(w[2])}<small class="ans">${'_ '.repeat(w[1].length)}</small>`:esc(w[1])}</span></li>`).join('')}</ul></div>`;
+ hud(bd,left);
+ const wg=$('#wg'),cellAt=(x,y)=>{const el=document.elementFromPoint(x,y);return el&&el.closest('#wg .cell')};
+ const C=(r,c)=>wg.children[r*n+c];
+ const path=(a,b)=>{const r0=+a.dataset.r,c0=+a.dataset.c,r1=+b.dataset.r,c1=+b.dataset.c,dr=Math.sign(r1-r0),dc=Math.sign(c1-c0),len=Math.max(Math.abs(r1-r0),Math.abs(c1-c0));
+  if(!(r0===r1||c0===c1||Math.abs(r1-r0)===Math.abs(c1-c0)))return[a];return Array.from({length:len+1},(_,k)=>C(r0+dr*k,c0+dc*k))};
+ const paint=()=>{$$('#wg .cell.tmp').forEach(c=>{c.classList.remove('tmp');if(!c.dataset.f)c.style.background=''});cur.forEach(c=>{c.classList.add('tmp');if(!c.dataset.f)c.style.background='#ffd23f';c.style.color='#1d2340'})};
+ let colorN=0;
+ const check=()=>{
+  const word=cur.map(c=>c.textContent).join(''),rev=[...word].reverse().join('');
+  const hit=pl.find(p=>!p.found&&(p.w===word||p.w===rev)&&cur.length===p.w.length&&(C(p.r,p.c)===cur[0]||C(p.r,p.c)===cur[cur.length-1]));
+  if(hit){hit.found=true;yes();const col=COL[colorN++%6];cur.forEach(c=>{c.dataset.f=1;c.style.background=col;c.style.color='#1d2340'});
+   const li=bd.querySelector(`li[data-w="${hit.w}"]`);li.classList.add('f','pop');if(g.hide)li.querySelector('.ans').textContent=hit.w;left--;hud(bd,left);
+   if(!left)setTimeout(()=>finish(pl.length),600)}
+  else if(cur.length>1){no();miss++;shake(wg)}
+  cur=[];paint();
+ };
+ wg.addEventListener('pointerdown',e=>{const c=e.target.closest('.cell');if(!c)return;e.preventDefault();
+  if(start&&start!==c){$$('.cell.start').forEach(x=>x.classList.remove('start'));cur=path(start,c);start=null;check();return}
+  start=c;drag=true;cur=[c];paint();wg.setPointerCapture(e.pointerId)});
+ wg.addEventListener('pointermove',e=>{if(!drag)return;const c=cellAt(e.clientX,e.clientY);if(c){cur=path(start,c);paint()}});
+ wg.addEventListener('pointerup',e=>{if(!drag)return;drag=false;const c=cellAt(e.clientX,e.clientY);
+  if(!c||c===start){cur=[];paint();start.classList.add('start');toSay='Τώρα πάτησε το τελευταίο γράμμα της λέξης.';return}
+  cur=path(start,c);start=null;$$('.cell.start').forEach(x=>x.classList.remove('start'));check()});
+}
+
+/* ---------- 4. ΣΤΑΥΡΟΛΕΞΟ ---------- */
+function cw(g,bd){
+ const cells={},starts={};let num=0;
+ const ordered=g.words.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+ ordered.forEach(w=>{const key=w[0]+','+w[1];if(!starts[key])starts[key]=++num;w.n=starts[key];
+  [...w[3]].forEach((ch,k)=>{const r=w[0]+(w[2]==='d'?k:0),c=w[1]+(w[2]==='a'?k:0),id=r+','+c;if(cells[id]&&cells[id]!==ch)console.warn('crossword clash',id);cells[id]=ch})});
+ let html='';
+ for(let r=0;r<g.rows;r++)for(let c=0;c<g.cols;c++){const id=r+','+c;html+=cells[id]?`<div>${starts[id]?`<sup>${starts[id]}</sup>`:''}<input maxlength="1" data-id="${id}" aria-label="Γράμμα"></div>`:'<div></div>'}
+ const cl=d=>ordered.filter(w=>w[2]===d).map(w=>`<p data-w="${w[3]}"><b>${w.n}.</b> ${esc(w[4])} <small>(${w[3].length} γράμματα)</small></p>`).join('');
+ bd.innerHTML=`<div class="cw"><div><div class="xg" id="xg" style="grid-template-columns:repeat(${g.cols},minmax(0,1fr))">${html}</div>
+ <div class="pad" id="pad">${[...AB].map(l=>`<button data-k="${l}">${l}</button>`).join('')}<button data-k="⌫" aria-label="Σβήσε">⌫</button></div></div>
+ <div class="clues"><h3>➡️ Οριζόντια</h3>${cl('a')}<h3>⬇️ Κάθετα</h3>${cl('d')}<div class="row"><button class="sm" id="hint">💡 Δείξε ένα γράμμα</button></div></div></div>`;
+ let last=null,dir='a',hints=0;
+ const inp=id=>bd.querySelector(`input[data-id="${id}"]`);
+ const ok=()=>{let all=true;
+  Object.keys(cells).forEach(id=>{const i=inp(id),v=norm(i.value);i.classList.toggle('ok',v===cells[id]);i.classList.toggle('no',!!v&&v!==cells[id]);if(v!==cells[id])all=false});
+  g.words.forEach(w=>{const good=[...w[3]].every((ch,k)=>norm(inp((w[0]+(w[2]==='d'?k:0))+','+(w[1]+(w[2]==='a'?k:0))).value)===ch);const p=bd.querySelector(`.clues p[data-w="${w[3]}"]`);if(good&&!p.classList.contains('ok')){p.classList.add('ok');yes()}});
+  if(all){miss=hints;setTimeout(()=>finish(Object.keys(cells).length/4,hints?`Χρησιμοποίησες ${hints} ${hints===1?'βοήθεια':'βοήθειες'}.`:'Χωρίς καμία βοήθεια!'),500)}};
+ const next=i=>{const[r,c]=i.dataset.id.split(',').map(Number);const n=inp(dir==='a'?r+','+(c+1):(r+1)+','+c)||inp(dir==='a'?(r+1)+','+c:r+','+(c+1));if(n)n.focus()};
+ bd.querySelector('#xg').addEventListener('focusin',e=>{if(e.target.tagName!=='INPUT')return;const[r,c]=e.target.dataset.id.split(',').map(Number);
+  if(last!==e.target){dir=(inp(r+','+(c+1))||inp(r+','+(c-1)))?'a':'d'}last=e.target});
+ bd.querySelector('#xg').addEventListener('input',e=>{const i=e.target;const v=norm(i.value).slice(-1);i.value=AB.includes(v)?v:'';if(i.value){const wrong=i.value!==cells[i.dataset.id];if(wrong){no();miss++}ok();if(!wrong)next(i)}});
+ bd.querySelector('#xg').addEventListener('keydown',e=>{if(e.key==='Backspace'&&!e.target.value){const[r,c]=e.target.dataset.id.split(',').map(Number);const p=inp(dir==='a'?r+','+(c-1):(r-1)+','+c);if(p){p.focus();p.value='';ok()}}});
+ bd.querySelector('#pad').addEventListener('pointerdown',e=>e.preventDefault());
+ bd.querySelector('#pad').addEventListener('click',e=>{const k=e.target.closest('button')?.dataset.k;if(!k)return;const i=last||bd.querySelector('#xg input');
+  if(k==='⌫'){i.value='';ok();i.focus();return}i.value=k;i.dispatchEvent(new Event('input',{bubbles:true}));if(document.activeElement!==last)(last||i).focus()});
+ bd.querySelector('#hint').onclick=()=>{const id=Object.keys(cells).find(id=>norm(inp(id).value)!==cells[id]);if(!id)return;hints++;const i=inp(id);i.value=cells[id];i.classList.add('pop');ok();i.focus()};
+ miss=0;
+}
+
+/* ---------- 5. ΚΩΔΙΚΑΣ ---------- */
+function codeGame(g,bd){
+ const words=g.words;let wi=0,pos=0;
+ const render=()=>{const w=words[wi];
+  bd.innerHTML=`<div class="hud"><span>Χρηματοκιβώτιο ${wi+1} από ${words.length}</span><span>Λάθη: ${miss}</span></div>
+  <div class="word">${[...w].map((ch,k)=>`<div class="slot"><code>${code(ch)}</code><div class="${k<pos?'f':k===pos?'nx':''}">${k<pos?ch:'🔒'}</div></div>`).join('')}</div>
+  <div class="keys">${[...AB].map(l=>`<button data-k="${l}"><b>${l}</b><small>${code(l)}</small></button>`).join('')}</div>`;
+  toSay='Ποιο γράμμα έχει τον κωδικό '+[...code(w[pos])].join(' ')+';';
+  bd.querySelectorAll('.keys button').forEach(b=>b.onclick=()=>{
+   if(b.dataset.k===w[pos]){yes();pos++;if(pos===w.length){win();wi++;pos=0;if(wi===words.length)return finish(words.reduce((a,x)=>a+x.length,0)/2,'Άνοιξες και τα 4 χρηματοκιβώτια!');setTimeout(render,500);bd.querySelectorAll('.slot div').forEach(d=>d.classList.add('f','pop'));bd.querySelectorAll('.slot div').forEach((d,k)=>d.textContent=w[k]);return}render()}
+   else{no();miss++;shake(b);bd.querySelector('.hud span:last-child').textContent='Λάθη: '+miss}});
+ };render();
+}
+
+/* ---------- 6. ΡΥΘΜΙΣΕΙΣ ---------- */
+function sim(g,bd){
+ const st={bg:'#4cc3ff',br:100,res:1920,dark:false};
+ const BG=[['#4cc3ff','γαλάζιο'],['#22c98f','πράσινο'],['#ff6b5e','κόκκινο'],['#8b5cf6','μωβ']];
+ const RES={800:'800 × 600',1280:'1280 × 720',1920:'1920 × 1080'};
+ const T=[['🎨 Άλλαξε το φόντο της επιφάνειας εργασίας σε πράσινο.',()=>st.bg==='#22c98f'],
+  ['🔅 Χαμήλωσε τη φωτεινότητα κάτω από 60%.',()=>st.br<60],
+  ['🔍 Βάλε ανάλυση 800 × 600. Κοίτα τι έπαθαν τα εικονίδια!',()=>st.res==800],
+  ['🌙 Κάνε σκούρα τη γραμμή εργασιών.',()=>st.dark],
+  ['↩️ Γύρνα στην αρχική ανάλυση 1920 × 1080 και φωτεινότητα πάνω από 80%.',()=>st.res==1920&&st.br>80]];
+ let t=0;toSay=g.intro+' '+T[0][0];
+ bd.innerHTML=`<ul class="mis" id="tl"></ul><div class="sim"><div class="mon"><div class="desk" id="dk"><div class="icons" id="ic">${[['🗑️','Κάδος'],['📁','Έγγραφα'],['🦊','Firefox'],['📄','Writer'],['🐱','Scratch'],['🎨','TuxPaint']].map(x=>`<div><span>${x[0]}</span>${x[1]}</div>`).join('')}</div><div class="tb" id="tb"><b>Έναρξη</b>🦊 📄 🐱<span style="margin-left:auto">10:45</span></div></div><div class="rl" id="rl"></div></div>
+ <div class="panel"><h3>⚙️ Ρυθμίσεις</h3>
+ <div>Εικόνα φόντου<div class="sw" id="sw">${BG.map(b=>`<button style="background:${b[0]}" data-c="${b[0]}" aria-label="Φόντο ${b[1]}"></button>`).join('')}</div></div>
+ <label>Φωτεινότητα: <b id="bv"></b><input type="range" id="br" min="20" max="100" value="100"></label>
+ <label>Ανάλυση οθόνης<select id="rs">${Object.entries(RES).map(([v,l])=>`<option value="${v}" ${v==1920?'selected':''}>${l}${v==1920?' (προτεινόμενη)':''}</option>`).join('')}</select></label>
+ <label style="display:flex;gap:10px;align-items:center;min-height:44px;font-weight:700"><input type="checkbox" id="dm" style="width:26px;height:26px;accent-color:#8b5cf6"> Σκούρα γραμμή εργασιών</label></div></div><div id="qz"></div>`;
+ const draw=()=>{const d=$('#dk'),f=Math.pow(1920/st.res,.8)*9;d.style.background=st.bg;d.style.filter=`brightness(${st.br}%)`;$('#ic').style.fontSize=f+'px';
+  const tb=$('#tb');tb.style.fontSize=f+'px';tb.style.background=st.dark?'#10204a':'#ffffff';tb.style.color=st.dark?'#fff':'#10204a';
+  $('#rl').textContent=`Ανάλυση: ${RES[st.res]} εικονοστοιχεία`;$('#bv').textContent=st.br+'%';
+  $$('#sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===st.bg));
+  $('#tl').innerHTML=T.map((x,i)=>`<li class="${i<t?'d':i===t?'now':''}">${i<t?'✅ ':''}${esc(x[0])}</li>`).join('')};
+ const check=()=>{if(t<T.length&&T[t][1]()){t++;yes();if(t<T.length)toSay=T[t][0];else quiz()}draw()};
+ const quiz=()=>{const ans='τόσο περισσότερες λεπτομέρειες φαίνονται',o=sh([ans,'τόσο πιο αργά γράφει το πληκτρολόγιο','τόσο λιγότερα χρώματα έχει']);
+  toSay='Τελευταία ερώτηση. Όσο περισσότερα εικονοστοιχεία έχει η ανάλυση της οθόνης…';
+  $('#qz').innerHTML=`<div class="bubble" style="margin-top:18px">${bot}<p>Τελευταία ερώτηση: Όσο περισσότερα εικονοστοιχεία έχει η ανάλυση της οθόνης…</p></div><div class="row">${o.map(x=>`<button style="background:var(--sun);padding:6px 16px">${esc(x)}</button>`).join('')}</div>`;
+  $$('#qz .row button').forEach(b=>b.onclick=()=>{if(b.textContent===ans)finish(5,'Μπράβο! Γι’ αυτό σε μικρή ανάλυση τα εικονίδια μεγαλώνουν και χωράνε λιγότερα πράγματα.');else{no();miss++;shake(b)}});
+  $('#qz').scrollIntoView({behavior:'smooth',block:'center'})};
+ $('#sw').onclick=e=>{const c=e.target.dataset.c;if(c){st.bg=c;check()}};
+ $('#br').oninput=e=>{st.br=+e.target.value;check()};
+ $('#rs').onchange=e=>{st.res=+e.target.value;check()};
+ $('#dm').onchange=e=>{st.dark=e.target.checked;check()};
+ draw();
+}
+
+$('#map').addEventListener('click',e=>{const b=e.target.closest('.stn');if(b)start(+b.dataset.i)});
+$('#back').onclick=()=>{cleanup();cleanup=()=>{};menu()};
+$('#speak').onclick=()=>say(toSay);
+menu();
+}
+</script>
+</body>
+</html>
