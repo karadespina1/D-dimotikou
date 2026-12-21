@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Αρχεία και φάκελοι Δ΄ τάξη</title>
+<meta name="claude:search" content="Διαδραστικά μαθήματα για παιδιά της Δ΄ Δημοτικού για τα μεγέθη αρχείων, την αντιγραφή, τη μετακίνηση και τη διαγραφή, τον Κάδο ανακύκλωσης, τα μέσα αποθήκευσης, το νέφος και τα συνημμένα. Κάθε μάθημα έχει θεωρία, ασκήσεις πάνω σε μια ψεύτικη οθόνη υπολογιστή και ένα μικρό τεστ με αστέρια. Φωτεινά χρώματα, μεγάλα κουμπιά και ζωγραφισμένα εικονίδια αρχείων.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Didact+Gothic&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf9,#1e2230);--ink:light-dark(#3a3f58,#eceaf6);--soft:light-dark(#7d8098,#b4b6cc);--blue:light-dark(#a9c8f5,#5d7fb8);--blue2:light-dark(#eef4fd,#2a3247);--sun:#f6d06b;--coral:#f29b8f;--ok:light-dark(#3f9a6e,#8fdcb4);--card:light-dark(#ffffff,#262b3c);--line:light-dark(#ebe4f2,#3a4058);--hd:light-dark(#dcebff,#2d3a57);--peach:light-dark(#ffe6da,#4a3530);--mint:light-dark(#daf3e7,#25443a);--butter:light-dark(#fff3cc,#463d22);--lilac:light-dark(#ece4fb,#3a3352)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.55 "Didact Gothic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Comfortaa,system-ui,sans-serif;line-height:1.1;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;min-height:44px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+svg{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:linear-gradient(120deg,var(--hd),var(--lilac) 60%,var(--peach));color:var(--ink);padding:22px 16px 26px;position:relative;overflow:hidden}
+header .in{max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:18px}
+header h1{font-size:clamp(30px,5vw,46px)}
+header p{margin:6px 0 0;font-size:19px;color:var(--soft)}
+header .art{flex:none;width:120px}
+@media(max-width:560px){header .art{width:76px}}
+</style>
+<header>
+  <div class="in">
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 120 100"><rect x="8" y="10" width="104" height="68" rx="8" fill="#7f8db8"/><rect x="15" y="17" width="90" height="54" rx="4" fill="#bfe0ff"/><path d="M28 30a3 3 0 0 1 3-3h10l4 4h16a3 3 0 0 1 3 3v18a3 3 0 0 1-3 3H31a3 3 0 0 1-3-3z" fill="#ffc23d"/><rect x="72" y="28" width="22" height="28" rx="2" fill="#fff"/><path d="M76 36h14M76 42h14M76 48h9" stroke="#1769d6" stroke-width="2.5"/><rect x="48" y="78" width="24" height="8" fill="#7f8db8"/><rect x="34" y="86" width="52" height="7" rx="3" fill="#7f8db8"/></svg>
+    </div>
+    <div>
+      <h1>Αρχεία και φάκελοι</h1>
+      <p>Δ΄ Δημοτικού · Πρώτα μαθαίνω, μετά παίζω!</p>
+    </div>
+  </div>
+</header>
+
+<style>
+main{max-width:1000px;margin:0 auto;padding:22px 16px 48px}
+.prog{display:flex;justify-content:space-between;color:var(--soft);font-size:16px;margin-bottom:6px}
+.bar{height:12px;background:var(--blue2);border-radius:9px;overflow:hidden;margin-bottom:22px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#f7c6b8,#f6d06b);border-radius:9px;transition:width .4s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.lc{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px;text-align:start;display:flex;gap:14px;align-items:center;transition:transform .15s,border-color .15s}
+.lc:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:0 8px 20px rgba(150,140,190,.18)}
+.lc .ico{flex:none;width:72px;height:72px;background:var(--c,var(--blue2));border-radius:18px;display:grid;place-items:center}
+.lc .ico svg{width:52px;height:52px}
+.lc h3{font-size:20px;margin-bottom:4px}
+.lc small{display:block;color:var(--soft);font-size:16px;line-height:1.35}
+.stars{color:var(--sun);font-size:22px;letter-spacing:2px;margin-top:4px}
+.stars .off{color:var(--line)}
+.num{font-family:Comfortaa,system-ui,sans-serif;font-size:14px;color:var(--soft);display:block;margin-bottom:2px}
+</style>
+<main id="app"></main>
+
+<style>
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.back{border:2px solid var(--line);border-radius:14px;padding:6px 14px;background:var(--card);font-size:17px}
+.top h2{font-size:clamp(22px,4vw,30px);flex:1}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:18px}
+.tab{border-radius:14px;padding:8px;text-align:center;background:var(--blue2);color:var(--soft);font-size:16px;line-height:1.3}
+.tab b{display:block;font-size:18px}
+.tab{border:2px solid transparent;transition:background .15s}
+.tab:hover{border-color:var(--blue)}
+.tab.on{background:var(--blue);color:var(--ink)}
+.tab.ok{background:light-dark(#dff5e8,#163a28);color:var(--ok)}
+.box{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:22px}
+.say{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px}
+.say p{margin:0;font-size:clamp(20px,3vw,24px);line-height:1.45;flex:1}
+.spk{flex:none;width:48px;height:48px;border-radius:50%;background:var(--sun);display:grid;place-items:center}
+.spk svg{width:26px}
+.theory{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:center}
+@media(max-width:700px){.theory{grid-template-columns:minmax(0,1fr)}}
+.theory.wide{grid-template-columns:minmax(0,1fr)}
+.theory.wide .txt{max-width:760px}
+.pic{background:var(--hd);border-radius:20px;padding:18px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;min-height:200px}
+.txt p{margin:0 0 12px;font-size:21px}
+.tip{background:var(--butter);border-radius:14px;padding:10px 14px;font-size:19px}
+.nav{display:flex;justify-content:flex-end;gap:10px;margin-top:20px;flex-wrap:wrap}
+.btn{background:var(--blue);color:light-dark(#2d3352,#fff);border-radius:16px;padding:10px 24px;font-size:20px;font-family:Comfortaa,system-ui,sans-serif}
+.btn.ghost{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.fi{display:flex;flex-direction:column;align-items:center;gap:4px;width:110px;padding:8px 4px;border-radius:12px;text-align:center;font-size:17px;line-height:1.2;color:inherit}
+.fi svg{width:64px;height:64px}
+.fi.big svg{width:90px;height:90px}
+.arrow{font-size:34px;color:var(--coral)}
+.lbl{font-family:Comfortaa,system-ui,sans-serif;font-size:16px;background:var(--peach);border-radius:10px;padding:4px 10px}
+</style>
+
+<style>
+.steps{background:var(--butter);border:2px solid light-dark(#f4e1a6,#5a4d2a);border-radius:18px;padding:12px 16px;margin-bottom:16px}
+.steps ol{margin:0;padding-inline-start:26px}
+.steps li{padding:4px 6px;border-radius:10px;color:var(--soft)}
+.steps li.now{color:var(--ink);background:var(--card);font-weight:bold;outline:2px solid #f6d06b}
+.steps li.done{color:var(--ok);text-decoration:line-through}
+.desk{background:radial-gradient(90% 60% at 85% 10%,rgba(255,255,255,.85) 0,rgba(255,255,255,0) 60%),linear-gradient(160deg,#d3e3fb,#e7defa 55%,#ffe4d8);border-radius:14px;padding:14px 14px 60px;min-height:300px;position:relative;color:var(--ink);overflow:hidden;box-shadow:inset 0 0 0 7px light-dark(#ddd6ec,#4a4566),0 4px 14px rgba(150,140,190,.18)}
+.desk .fi{color:#3a3f58;text-shadow:none}
+.desk .row{display:flex;flex-wrap:wrap;gap:6px}
+.task{position:absolute;left:7px;right:7px;bottom:7px;height:46px;background:rgba(255,255,255,.75);backdrop-filter:blur(12px);color:#1b1b1b;display:flex;align-items:center;gap:8px;padding:0 12px;font-size:13px;border-top:1px solid rgba(255,255,255,.6);border-radius:0 0 8px 8px}
+.task .st{width:32px;height:32px;border-radius:6px;background:transparent;display:grid;place-items:center}
+.task .ap{width:34px;height:34px;border-radius:8px;display:grid;place-items:center}
+.task .ap.on{background:rgba(255,255,255,.7);box-shadow:inset 0 -3px 0 -1px #0067c0}
+.task .ap svg{width:26px;height:26px}
+.task .clk{margin-inline-start:auto;text-align:end;line-height:1.15}
+[data-t]{cursor:pointer}
+.fi[data-t]:hover{background:rgba(255,255,255,.55)}
+.sel{background:rgba(255,255,255,.7)!important;outline:2px solid #a9c8f5}
+.win{background:#fff;color:#1b1b1b;border-radius:8px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.32),0 0 0 1px rgba(0,0,0,.1);margin:6px auto;max-width:540px}
+.win .tb{background:#f3f3f3;color:#1b1b1b;display:flex;align-items:center;gap:8px;padding:0 0 0 10px;font-size:15px;height:36px;border-bottom:0}
+.win .tb .ti{width:18px;height:18px}
+.win .tb .ctl{margin-inline-start:auto;display:flex;height:100%}
+.win .tb .ctl span{width:44px;display:grid;place-items:center;color:#1b1b1b;font-size:14px}
+.win .tb .ctl span:hover{background:rgba(0,0,0,.06)}
+.win .tb .ctl span:last-child:hover{background:#c42b1c;color:#fff}
+.dlg .fi{color:#1b1b1b;text-shadow:none;border:1px solid transparent}
+.dlg .fi[data-t]:hover{background:#e5f1fb}
+.dlg .fi.sel{background:#cce8ff!important;outline:none;border-color:#99d1ff}
+.dlg{box-shadow:0 8px 24px rgba(0,0,0,.22)}
+.fd{max-width:640px;margin:-64px auto 0;position:relative;z-index:4;box-shadow:0 18px 40px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.12)}
+.fd .fbar{display:flex;gap:4px;align-items:center;padding:6px 8px;background:#fff;border-bottom:1px solid #e5e5e5}
+.fd .nb{width:26px;height:28px;display:grid;place-items:center;color:#8a8f9c;font-size:15px}
+.fd .addr{flex:1;border:1px solid #d6d6d6;border-radius:4px;padding:4px 8px;font-size:14px;display:flex;gap:6px;align-items:center;white-space:nowrap;overflow:hidden;color:#1b1b1b}
+.fd .addr svg{width:18px;height:18px}
+.fd .addr>span{flex:none}
+@media(max-width:600px){.fd .addr{justify-content:flex-end}.fd .addr>span:first-child{display:none}}
+.fd .srch{width:130px;border:1px solid #d6d6d6;border-radius:4px;padding:4px 8px;font-size:14px;color:#8a8a8a;white-space:nowrap}
+.fd .fbody{display:grid;grid-template-columns:180px minmax(0,1fr);min-height:200px;background:#fff;color:#1b1b1b}
+.fd .fnav{border-inline-end:1px solid #e5e5e5;padding:4px;background:#fbfbfb}
+.fd.mk .fnav{box-shadow:inset 0 0 0 3px #f2b5a9;background:#fff6f2}
+.fd.mk .main{box-shadow:inset 0 0 0 3px #8fd3b0;background:#f3fbf7}
+.colh{flex-basis:100%;font:700 14px Comfortaa,system-ui,sans-serif;color:#3f9a6e;padding:2px 4px}
+.fd.mk .fnav .h{font:700 14px Comfortaa,system-ui,sans-serif;color:#c4685c}
+.fd .fnav .h{color:#8a8a8a;font-size:12px;padding:6px 8px 2px}
+.fd .ni{display:flex;gap:6px;align-items:center;padding:2px 8px;border-radius:4px;min-height:32px;width:100%;text-align:start;font-size:14px;color:#1b1b1b}
+.fd .ni span:first-child{width:20px;flex:none}.fd .ni svg{width:20px;height:20px}
+.fd .ni:hover{background:#e5f1fb}.fd .ni.on{background:#cce8ff}
+.fd .ni.sub{padding-inline-start:22px}
+.fd .menu{z-index:7}
+.fd .drop button[disabled]{color:#b0b4c0;cursor:default}
+.fd .main{padding:8px;display:flex;flex-wrap:wrap;gap:4px;align-content:flex-start}
+.fd .main .fi{color:#1b1b1b;width:calc(100px * var(--fz,1));font-size:14px;border:1px solid transparent;text-shadow:none}
+.fd .main .fi svg{width:calc(50px * var(--fz,1));height:calc(50px * var(--fz,1))}
+.fd .main .fi[data-t]:hover{background:#e5f1fb}
+.fd .main .fi.sel{background:#cce8ff!important;border-color:#99d1ff;outline:none}
+.fd .foot{background:#f3f3f3;padding:8px 10px;border-top:1px solid #e5e5e5;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 8px;align-items:center;font-size:14px;color:#1b1b1b}
+.fd .inp{border:1px solid #cfcfcf;border-bottom:2px solid #0067c0;border-radius:4px;background:#fff;padding:4px 8px;min-height:32px;font-size:16px}
+.fd .sel2{border:1px solid #cfcfcf;border-radius:4px;background:#fff;padding:4px 8px;min-height:32px;display:flex;justify-content:space-between;align-items:center}
+.fd .btns{grid-column:1/-1;display:flex;justify-content:flex-end;gap:8px}
+.fd .b{min-height:34px;padding:0 20px;border-radius:4px;border:1px solid #cfcfcf;background:#fff;font-size:14px;color:#1b1b1b}
+.fd .b.p{background:#0067c0;color:#fff;border-color:#0067c0}
+.fd .chip{font-size:15px;min-height:36px}
+@media(max-width:600px){.fd{margin-top:-40px}.fd .fbody{grid-template-columns:104px minmax(0,1fr)}.fd .srch,.fd .nb:nth-child(2){display:none}.fd .ni{font-size:12px;padding:2px 4px;gap:4px}.fd.mk .fnav{box-shadow:inset 0 0 0 3px #f2b5a9;background:#fff6f2}
+.fd.mk .main{box-shadow:inset 0 0 0 3px #8fd3b0;background:#f3fbf7}
+.colh{flex-basis:100%;font:700 14px Comfortaa,system-ui,sans-serif;color:#3f9a6e;padding:2px 4px}
+.fd.mk .fnav .h{font:700 14px Comfortaa,system-ui,sans-serif;color:#c4685c}
+.fd .fnav .h{font-size:11px;padding:4px}.fd .main .fi{width:calc(78px * var(--fz,1));font-size:12px}.fd .main .fi svg{width:calc(40px * var(--fz,1));height:calc(40px * var(--fz,1))}.fd .foot{grid-template-columns:minmax(0,1fr)}}
+.fd.fx{margin:6px auto;max-width:700px;z-index:1;box-shadow:0 10px 30px rgba(0,0,0,.25),0 0 0 1px rgba(0,0,0,.1)}
+.fd .main{position:relative;min-height:210px}
+.fd button.nb{width:34px;height:34px;min-height:34px;border-radius:50%;border:2px solid #0067c0;background:#e8f2ff;color:#0067c0;font-size:18px;font-weight:bold;flex:none}
+.fd button.zb{border-radius:9px;border-color:#7a9fdc;background:#fff;color:#2b5fa8;font-size:20px}
+.fd button.zb:hover,.fd button.nb:hover{background:#d6e8ff}
+.fd button.nb[data-t="back"]{box-shadow:0 0 0 4px rgba(0,103,192,.18)}
+.fd .vb{min-height:30px;padding:0 10px;border:1px solid #d6d6d6;border-radius:4px;background:#fff;font-size:13px;color:#1b1b1b;white-space:nowrap;flex:none}
+.vdrop{position:absolute;right:10px;top:76px;z-index:6;background:#f9f9f9;border:1px solid #d6d6d6;border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.2);padding:4px;display:flex;flex-direction:column;min-width:150px}
+.vdrop button,.cm button{min-height:36px;text-align:start;padding:0 12px;border-radius:4px;font-size:14px;color:#1b1b1b;display:flex;gap:8px;align-items:center}
+.vdrop button:hover,.cm button:hover{background:#e5f1fb}
+.cm{position:absolute;left:26%;top:36px;z-index:6;background:#f9f9f9;border:1px solid #d6d6d6;border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.2);padding:4px;min-width:170px;display:flex;flex-direction:column}
+.cm.sub{left:calc(26% + 172px);top:40px}
+.cm svg{width:20px;height:20px}
+.stat{background:#f3f3f3;color:#5b6476;font-size:12px;padding:3px 10px;border-top:1px solid #e5e5e5}
+.lst{width:100%;font-size:14px;color:#1b1b1b}
+.lh,.lr{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,.8fr) minmax(0,1.2fr);gap:8px;align-items:center;padding:4px 8px;text-align:start;width:100%}
+.lh{color:#5b6476;border-bottom:1px solid #e5e5e5;font-size:13px}
+.lr{min-height:38px;border-radius:4px}.lr[data-t]:hover{background:#e5f1fb}.lr.sel{background:#cce8ff}
+.ln{display:flex;gap:8px;align-items:center}.ln svg{width:24px;height:24px;flex:none}
+.nbx{background:#fff;border:1px solid #0067c0;padding:0 4px;color:#1b1b1b}
+.namebox{flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;padding:8px;background:#f3f3f3;border-radius:6px;font-size:14px}
+.toast{position:absolute;right:10px;bottom:10px;background:#fff;border:1px solid #d6d6d6;border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.18);padding:8px 12px;font-size:14px;color:#1b1b1b}
+.tree{background:var(--card);border-radius:12px;padding:10px 14px;font-size:17px;line-height:2;text-align:start;width:100%}
+.tree svg{width:26px;height:26px;display:inline-block;vertical-align:middle;margin-inline-end:6px}
+@media(max-width:600px){.desk .cm.dm{position:static;margin:8px 0 0 auto;width:max-content;max-width:100%}.cm{left:6px}.cm.sub{left:24px;top:150px}.lh,.lr{font-size:13px;gap:6px;padding:4px;grid-template-columns:minmax(0,1fr) auto}.lh>span:nth-child(3),.lr>span:nth-child(3){display:none}.ln{align-items:flex-start}.ln span{overflow-wrap:anywhere}.vdrop{top:70px}.fd button.nb{width:34px;height:34px;min-height:34px;border-radius:50%;border:2px solid #0067c0;background:#e8f2ff;color:#0067c0;font-size:18px;font-weight:bold;flex:none}
+.fd button.zb{border-radius:9px;border-color:#7a9fdc;background:#fff;color:#2b5fa8;font-size:20px}
+.fd button.zb:hover,.fd button.nb:hover{background:#d6e8ff}
+.fd button.nb[data-t="back"]{box-shadow:0 0 0 4px rgba(0,103,192,.18)}
+.fd .vb{font-size:12px;padding:0 6px}.tree{font-size:14px}}
+.sz{width:100%;display:flex;flex-direction:column;gap:8px;background:var(--card);border-radius:12px;padding:12px}
+.szr{display:grid;grid-template-columns:40px 52px minmax(0,1fr) 70px;gap:4px 10px;align-items:center;font-size:16px}
+.szr small{grid-column:3/-1;color:var(--soft);font-size:13px;margin-top:-4px}
+.szi svg{width:36px;height:36px}
+.szb{height:14px;background:var(--blue2);border-radius:7px;overflow:hidden}.szb i{display:block;height:100%;background:linear-gradient(90deg,#a9c8f5,#c8b2f2);border-radius:7px}
+.szv{font-weight:bold;text-align:end}
+.mv{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center}.mv>div{position:relative}.mvin{position:absolute;right:2px;top:34px;width:44px}.mvin svg{width:44px;height:44px}
+.kbd{display:inline-grid;place-items:center;min-width:64px;min-height:44px;padding:0 12px;border-radius:8px;background:#fff;border:1px solid #c9d0db;box-shadow:0 3px 0 #c9d0db;font:600 15px system-ui,sans-serif;color:#3a3f58}
+.keys{display:flex;gap:8px;justify-content:center;margin:10px 0 4px}
+.kdel{background:#fff6f2;border-color:#f2b5a9;box-shadow:0 3px 0 #f2b5a9}
+.web{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:620px;margin:0 auto;color:#1b1b1b}
+.wtabs{background:#e9edf3;padding:6px 8px 0}.wtab{display:inline-flex;gap:6px;align-items:center;background:#fff;border-radius:8px 8px 0 0;padding:6px 12px;font-size:14px}.wtab svg{width:16px;height:16px}
+.waddr{display:flex;gap:10px;align-items:center;padding:6px 10px;border-bottom:1px solid #e5e5e5;font-size:14px;color:#5b6476}.waddr div{flex:1;background:#f1f3f6;border-radius:16px;padding:4px 12px;color:#1b1b1b;white-space:nowrap;overflow:hidden}
+.wpage{padding:14px 18px}.wimg{width:min(100%,260px);border-radius:8px;overflow:hidden}
+.mailf{background:#fff;color:#1b1b1b;font-size:15px}.mailf div{display:flex;gap:10px;padding:8px 14px;border-bottom:1px solid #eee;flex-wrap:wrap}.mailf span{color:#7d8098;width:50px}
+.mailb{display:flex;gap:8px;padding:8px 12px;background:#f3f3f3;flex-wrap:wrap}
+.mailb .b{min-height:36px;padding:0 16px;border-radius:4px;border:1px solid #cfcfcf;background:#fff;color:#1b1b1b;font-size:14px}.mailb .b.p{background:#0067c0;color:#fff;border-color:#0067c0}
+.attc{display:inline-flex;gap:8px;align-items:center;margin:0 14px 10px;padding:6px 10px;border:1px solid #cfcfcf;border-radius:6px;background:#f9f9f9;color:#1b1b1b;font-size:14px}.attc svg{width:24px;height:24px}
+.near{position:relative;display:inline-block}
+.empty{color:#7d8098;padding:30px 10px;width:100%;text-align:center}
+.near>.cm{white-space:nowrap}
+.binw{max-width:640px;margin:8px auto 0;overflow:visible}
+.binw .tb{border-radius:8px 8px 0 0}
+.binw .tools{gap:8px}
+.binw .b,.confirm .b{display:inline-flex;gap:6px;align-items:center;border:1px solid #cfcfcf;border-radius:4px;padding:0 12px;min-height:36px;background:#fff;color:#1b1b1b;font-size:14px}
+.binw .b svg{width:20px;height:20px}
+.confirm .b.p{background:#0067c0;color:#fff;border-color:#0067c0;padding:0 22px}
+.binw .lr{cursor:default}.binw .lr[data-t="item"]{cursor:pointer}
+.confirm{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);width:min(92%,400px);z-index:8}
+@media(max-width:600px){.toast{left:6px;right:6px;bottom:6px;font-size:12px;padding:4px 8px;opacity:.95}.szr{grid-template-columns:30px 42px minmax(0,1fr) 56px;font-size:14px}.szi svg{width:28px;height:28px}.wpage{padding:10px}}
+.dlg .loc svg{width:32px!important;height:32px!important}
+.tools{display:flex;gap:8px;align-items:center;padding:6px 10px;background:#f9f9f9;border-bottom:1px solid #e1e1e1}
+.tools i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(0,0,0,.12)}
+.tools i.on{outline:2px solid #0067c0;outline-offset:2px}
+.menu{display:flex;gap:2px;background:#f3f3f3;color:#1b1b1b;padding:2px 6px;font-size:15px;position:relative;border-bottom:1px solid #e1e1e1}
+.win .menu button:hover,.win .drop button:hover{background:rgba(0,0,0,.06)}
+.menu button{min-height:34px;padding:0 10px;border-radius:6px}
+.menu button:hover,.drop button:hover{background:var(--blue2)}
+.drop{position:absolute;top:36px;left:6px;background:#f9f9f9;color:#1b1b1b;border:1px solid #d6d6d6;border-radius:8px;padding:4px;box-shadow:0 6px 16px rgba(0,0,0,.25);display:flex;flex-direction:column;min-width:180px;z-index:3}
+.drop button{text-align:start;padding:4px 12px;display:flex;gap:8px;align-items:center}
+.drop svg{width:22px}
+.canvas{display:grid;grid-template-columns:repeat(8,1fr);gap:1px;margin:12px;background:#ececec;border:1px solid #d9d9d9;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.canvas b{aspect-ratio:1;background:#fff}
+.canvas b.on{background:#ffc90e}
+.dlg{background:#fafafa;color:#1b1b1b;border:1px solid #cfcfcf;border-radius:8px;padding:12px 14px;margin:10px;font-size:16px}
+.dlg .btn{background:#0067c0;border-radius:4px;font:16px system-ui,sans-serif;padding:6px 22px}
+.dlg .chip{background:#fff;border:1px solid #cfcfcf;border-radius:4px;color:#1b1b1b}
+.dlg .f{border:1px solid #cfcfcf;border-bottom:2px solid #0067c0;border-radius:4px;padding:6px 10px;min-height:42px;font-size:19px;background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{border:2px solid var(--line);border-radius:12px;padding:4px 14px;background:var(--bg)}
+.wrong{animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+.msg{min-height:34px;margin-top:12px;font-size:20px;font-weight:bold}
+.msg.good{color:var(--ok)}.msg.bad{color:light-dark(#c4685c,#f2a99f)}
+.black{background:linear-gradient(160deg,#e4e0f0,#d6d2e6);min-height:240px;border-radius:12px;display:grid;place-items:center}
+.pwr{width:64px;height:64px;border-radius:50%;background:#fff;box-shadow:0 4px 12px rgba(150,140,190,.3);display:grid;place-items:center}
+.pwr svg{width:40px}
+</style>
+
+<style>
+.pool{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;background:var(--lilac);border-radius:18px;padding:12px;min-height:110px;margin-bottom:14px}
+.pool .fi{background:var(--card);border:2px solid var(--line)}
+.fi.wide{width:170px;padding:12px 10px;font-size:17px;justify-content:center}
+.bin .fi.wide{width:150px;font-size:14px;background:var(--hd);padding:6px}
+.pool .fi.sel{outline:3px solid #f2b5a9;background:var(--card)!important}
+.bins{display:grid;grid-template-columns:repeat(var(--t,2),minmax(0,1fr));gap:12px}
+.bin{border:3px dashed light-dark(#c9b8ec,#6a5d93);border-radius:18px;padding:10px;min-height:150px;display:flex;flex-direction:column;align-items:center;background:var(--card)}
+.bin h3{font-size:19px;display:flex;align-items:center;gap:8px;margin:4px 0 8px}
+.bin h3 svg{width:36px;height:36px}
+.bin .in{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+.bin .fi{width:86px;font-size:14px}.bin .fi svg{width:44px;height:44px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.opt{border:3px solid var(--line);border-radius:18px;padding:14px;background:var(--card);display:flex;flex-direction:column;align-items:center;gap:8px;font-size:20px;text-align:center}
+.opt svg{width:72px;height:72px}
+.opt:nth-child(3n+1){background:var(--hd)}.opt:nth-child(3n+2){background:var(--butter)}.opt:nth-child(3n){background:var(--lilac)}
+.opt{border-color:transparent}
+.opt:hover{border-color:var(--blue)}
+.opt.ok{border-color:#8fd3b0!important;background:var(--mint)!important}
+.opt.no{border-color:var(--coral)!important;background:var(--peach)!important}
+.end{text-align:center;padding:10px}
+.end .big{font-size:64px;color:#f6d06b;letter-spacing:6px}
+.qn{color:var(--soft);font-size:16px;margin-bottom:6px}
+@media(max-width:760px){.bins{grid-template-columns:repeat(var(--m,2),minmax(0,1fr))}}
+@media(max-width:600px){
+ body{font-size:17px}
+ main{padding:14px 10px 32px}
+ header{padding:16px 12px 18px}
+ .box{padding:14px;border-radius:18px}
+ .say p{font-size:19px}
+ .txt p{font-size:18px}
+ .tip{font-size:17px}
+ .top h2{font-size:21px}
+ .tab{font-size:13px;padding:6px 4px}.tab b{font-size:16px}
+ .fi,.pool .fi{width:92px;font-size:15px}
+ .pool .fi.wide{width:46%;font-size:15px}
+ .bin .fi.wide{width:100%;font-size:12px}
+ .fi svg{width:52px;height:52px}
+ .fi.big svg{width:72px;height:72px}
+ .bins{gap:8px}
+ .bin{min-height:110px;padding:6px}
+ .bin h3{font-size:16px;flex-direction:column;gap:2px;text-align:center}
+ .bin .fi{width:66px;font-size:12px}.bin .fi svg{width:36px;height:36px}
+ .desk{padding:10px 10px 60px;min-height:250px}
+ .desk .fi{width:82px}
+ .win .tb{font-size:14px}.win .tb .ctl span{width:34px}
+ .menu{font-size:14px}
+ .tools{flex-wrap:wrap;gap:6px}.tools span{display:none}.tools i{width:20px;height:20px}
+ .canvas{margin:8px}
+ .dlg{margin:8px;padding:10px}
+ .steps{padding:10px 12px}.steps li{font-size:17px}
+ .opts{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:8px}
+ .opt{padding:10px;font-size:18px}.opt svg{width:56px;height:56px}
+ .pic{min-height:150px;padding:12px;gap:8px}
+ .nav{flex-direction:column-reverse}.nav .btn{width:100%}
+ .lc{padding:14px}.lc .ico{width:60px;height:60px}.lc .ico svg{width:44px;height:44px}
+}
+</style>
+
+<script>
+{
+/* ---------- εικονίδια ---------- */
+const P={
+ sea:'<rect width="40" height="28" fill="url(#sky)"/><circle cx="30" cy="8" r="4.5" fill="url(#sunr)"/><path d="M0 16q5-2.5 10 0t10 0 10 0 10 0V28H0z" fill="url(#sea)"/><path d="M3 20q3-1.5 6 0M17 23q3-1.5 6 0M29 19q3-1.5 6 0" stroke="rgba(255,255,255,.55)" stroke-width=".8" fill="none"/><path d="M0 25q20-3 40 0v3H0z" fill="#e8d3a2"/>',
+ sun:'<rect width="40" height="28" fill="url(#sky)"/><path d="M0 21q10-4 20 0t20 0V28H0z" fill="url(#grass)"/><circle cx="20" cy="11" r="6.5" fill="url(#sunr)"/>',
+ dog:'<rect width="40" height="28" fill="#e9f7e1"/><ellipse cx="20" cy="16" rx="9" ry="8" fill="#c98a4b"/><ellipse cx="11" cy="12" rx="3.5" ry="7" fill="#8a5a2b"/><ellipse cx="29" cy="12" rx="3.5" ry="7" fill="#8a5a2b"/><circle cx="17" cy="14" r="1.4" fill="#222"/><circle cx="23" cy="14" r="1.4" fill="#222"/><ellipse cx="20" cy="19" rx="2.4" ry="1.8" fill="#222"/>',
+ aunt:'<rect width="40" height="28" fill="#ffe7f0"/><path d="M10 26q0-20 10-20t10 20z" fill="#7a3e1d"/><circle cx="20" cy="15" r="7" fill="#f7c9a3"/><circle cx="17.5" cy="14" r="1.1" fill="#222"/><circle cx="22.5" cy="14" r="1.1" fill="#222"/><path d="M17 18q3 2 6 0" stroke="#c33" stroke-width="1.2" fill="none"/><path d="M12 28q8-7 16 0" fill="#e0457b"/>',
+ tree:'<rect width="40" height="28" fill="#dfe9f3"/><path d="M0 24h40v4H0z" fill="#f7fbff"/><path d="M20 3l7 9h-4l6 8h-18l6-8h-4z" fill="#2e6b3a"/><rect x="18.5" y="20" width="3" height="5" fill="#6b4226"/><circle cx="20" cy="3" r="1.8" fill="#f2b632"/><circle cx="16.5" cy="12" r="1.1" fill="#c8372d"/><circle cx="23.5" cy="16.5" r="1.1" fill="#c8372d"/><circle cx="18" cy="18" r="1.1" fill="#f2b632"/>',
+ flower:'<rect width="40" height="28" fill="#cfe6c4"/><path d="M20 15v13" stroke="#3f7d32" stroke-width="1.8"/><path d="M20 22q-5-1-6-4 4 0 6 3" fill="#4f8f3a"/><g fill="#e45d7a"><circle cx="20" cy="7" r="3.4"/><circle cx="25.5" cy="10.5" r="3.4"/><circle cx="14.5" cy="10.5" r="3.4"/><circle cx="17" cy="15.5" r="3.4"/><circle cx="23" cy="15.5" r="3.4"/></g><circle cx="20" cy="11.5" r="2.8" fill="#f2b632"/>',
+ house:'<rect width="40" height="28" fill="url(#sky)"/><path d="M0 22h40v6H0z" fill="url(#grass)"/><path d="M9 14l11-9 11 9z" fill="#a8452f"/><rect x="11" y="14" width="18" height="10" fill="#efe2c6"/><rect x="18" y="17" width="4" height="7" fill="#6b4226"/><rect x="13" y="16" width="3.5" height="3.5" fill="#8ec5ee"/><rect x="23.5" y="16" width="3.5" height="3.5" fill="#8ec5ee"/>',
+ cat:'<rect width="40" height="28" fill="#f1ecff"/><path d="M12 9l3 5h10l3-5 1 9q-9 8-18 0z" fill="#888"/><circle cx="20" cy="18" r="7" fill="#999"/><circle cx="17" cy="17" r="1.2" fill="#222"/><circle cx="23" cy="17" r="1.2" fill="#222"/>'
+};
+const pg='<path d="M15 4h24l13 13v40a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z" fill="url(#gp)" stroke="#b9c5d4" stroke-width="1.2"/><path d="M39 4v10a3 3 0 0 0 3 3h10" fill="#dfe6ef" stroke="#b9c5d4" stroke-width="1.2"/>';
+const tag=(c,t)=>`<rect x="6" y="42" width="30" height="13" rx="3" fill="${c}"/><text x="21" y="51.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="8.5" fill="#fff">${t}</text>`;
+function ic(k,p){
+ let tx;if(p&&p.includes('|'))[p,tx]=p.split('|');
+ const s=b=>`<svg viewBox="0 0 64 64" aria-hidden="true"><g filter="url(#sh)">${b}</g></svg>`;
+ switch(k){
+  case 'folder':return s('<path d="M5 15a4 4 0 0 1 4-4h14.5a4 4 0 0 1 3 1.3L30 16h25a4 4 0 0 1 4 4v28H5z" fill="url(#fb)"/><rect x="10" y="18" width="44" height="24" rx="2" fill="#fff"/><rect x="13" y="21" width="38" height="20" rx="2" fill="#eef3f9"/><path d="M4 26a4 4 0 0 1 4-4h48a4 4 0 0 1 4 4.3l-1.8 24a4 4 0 0 1-4 3.7H9.8a4 4 0 0 1-4-3.7L4 26.3z" fill="url(#ff)"/><path d="M8 25.5h48" stroke="#fff6cf" stroke-width="1.4" stroke-linecap="round"/>');
+  case 'image':return s(`<rect x="6" y="9" width="52" height="44" rx="4" fill="#fff"/><svg x="10" y="13" width="44" height="36" viewBox="0 0 40 28" preserveAspectRatio="xMidYMid slice">${P[p||'sea']}</svg><rect x="10" y="13" width="44" height="36" fill="none" stroke="rgba(0,0,0,.12)"/>`+tag('#63b48d',tx||'jpg'));
+  case 'video':return s(pg+'<rect x="17" y="17" width="30" height="22" rx="3" fill="url(#gv)"/><circle cx="32" cy="28" r="7" fill="rgba(255,255,255,.92)"/><path d="M30 24.5l6 3.5-6 3.5z" fill="#e3867c"/>'+tag('#e3867c',tx||'mp4'));
+  case 'audio':return s(pg+'<circle cx="32" cy="27" r="11" fill="url(#ga)"/><path d="M29.5 32V21l8-2v11" stroke="#fff" stroke-width="2.2" fill="none"/><circle cx="27.5" cy="32" r="2.8" fill="#fff"/><circle cx="35.5" cy="30" r="2.8" fill="#fff"/>'+tag('#a487e0',tx||'mp3'));
+  case 'text':return s(pg+'<path d="M19 20h20M19 25h26M19 30h26M19 35h22" stroke="#a9b8cf" stroke-width="2.2" stroke-linecap="round"/>'+tag('#7ea2de',tx||'odt'));
+  case 'save':return s('<path d="M10 6h37l11 11v37a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4z" fill="url(#gb)"/><rect x="18" y="6" width="26" height="17" rx="1.5" fill="url(#gm)"/><rect x="34" y="9" width="6" height="11" rx="1" fill="#7a9fdc"/><rect x="14" y="32" width="36" height="26" rx="2" fill="#fff"/><path d="M19 39h26M19 45h26M19 51h18" stroke="#c9d6e6" stroke-width="2"/>');
+  case 'print':return s('<rect x="17" y="5" width="30" height="20" rx="1.5" fill="#fff" stroke="#b9c5d4"/><rect x="5" y="21" width="54" height="26" rx="6" fill="url(#gg)"/><rect x="5" y="21" width="54" height="7" rx="3" fill="rgba(255,255,255,.25)"/><circle cx="50" cy="31" r="2.6" fill="#3ddc84"/><rect x="16" y="38" width="32" height="21" rx="1.5" fill="#fff" stroke="#b9c5d4"/><path d="M21 45h22M21 51h16" stroke="#c9d6e6" stroke-width="2"/>');
+  case 'cut':return s('<path d="M26 37L45 7M38 37L19 7" stroke="url(#gm)" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="34" r="2" fill="#6b7787"/><circle cx="19" cy="47" r="9" fill="none" stroke="#ee9f97" stroke-width="5"/><circle cx="45" cy="47" r="9" fill="none" stroke="#ee9f97" stroke-width="5"/>');
+  case 'trash':return s('<path d="M13 19h38l-3.2 35a4 4 0 0 1-4 3.6H20.2a4 4 0 0 1-4-3.6z" fill="url(#gt)"/><path d="M24 25l1 26M32 25v26M40 25l-1 26" stroke="rgba(255,255,255,.55)" stroke-width="2.4" stroke-linecap="round"/><rect x="9" y="11" width="46" height="8" rx="3" fill="url(#gg)"/><path d="M26 11V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3" fill="none" stroke="#6b7787" stroke-width="2.4"/>');
+  case 'power':return s('<path d="M21 17a19 19 0 1 0 22 0" stroke="#ee9f97" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M32 8v22" stroke="#ee9f97" stroke-width="6" stroke-linecap="round"/>');
+  case 'paint':return s('<path d="M32 6c15 0 26 10 26 22 0 9-7 11-12 10-4-1-6 2-5 6 2 6-3 14-11 14C17 58 6 46 6 32S17 6 32 6z" fill="url(#gp)" stroke="#c9b48a" stroke-width="1.2"/><circle cx="20" cy="26" r="5" fill="#e5484d"/><circle cx="31" cy="17" r="5" fill="#ffc23d"/><circle cx="43" cy="21" r="5" fill="#1f9d55"/><circle cx="19" cy="40" r="5" fill="#1769d6"/>');
+  case 'keyboard':return s('<rect x="3" y="18" width="58" height="30" rx="5" fill="url(#gg)"/><rect x="5" y="20" width="54" height="26" rx="4" fill="#e9edf3"/>'+[0,1,2].map(r=>Array.from({length:9},(_,i)=>`<rect x="${8+i*5.6}" y="${23+r*6.5}" width="4.4" height="4.6" rx="1" fill="#fff" stroke="#c9d0db" stroke-width=".6"/>`).join('')).join('')+'<rect x="18" y="42" width="28" height="3" rx="1" fill="#fff" stroke="#c9d0db" stroke-width=".6"/>');
+  case 'mouse':return s('<path d="M32 6c-11 0-17 9-17 22v10c0 12 7 20 17 20s17-8 17-20V28C49 15 43 6 32 6z" fill="url(#gp)" stroke="#b9c5d4" stroke-width="1.4"/><path d="M32 6v20M15 26h34" stroke="#b9c5d4" stroke-width="1.4"/><rect x="30" y="12" width="4" height="9" rx="2" fill="#a9c8f5"/>');
+  case 'scanner':return s('<path d="M6 30h52l-2 18a4 4 0 0 1-4 3.6H12a4 4 0 0 1-4-3.6z" fill="url(#gg)"/><rect x="4" y="22" width="56" height="9" rx="3" fill="#e3e8ef" stroke="#b9c5d4"/><rect x="10" y="36" width="44" height="4" rx="2" fill="#a9e3ff"/><circle cx="50" cy="46" r="2" fill="#8fd3b0"/>');
+  case 'camera':return s('<rect x="6" y="18" width="52" height="34" rx="6" fill="#c9cfdc"/><path d="M22 18l4-6h12l4 6" fill="#b3bacb"/><circle cx="32" cy="35" r="12" fill="#eef2f8"/><circle cx="32" cy="35" r="8.5" fill="#7f8ba6"/><circle cx="32" cy="35" r="4.5" fill="#4a5470"/><circle cx="29.5" cy="32.5" r="1.6" fill="#fff"/><rect x="46" y="22" width="7" height="4" rx="1" fill="#fff6cf"/>');
+  case 'mic':return s('<rect x="23" y="5" width="18" height="30" rx="9" fill="url(#gt)"/><path d="M26 13h12M26 18h12M26 23h12" stroke="rgba(255,255,255,.7)" stroke-width="1.6"/><path d="M17 27a15 15 0 0 0 30 0" stroke="#99a3b5" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M32 42v10M23 55h18" stroke="#99a3b5" stroke-width="3.4" stroke-linecap="round"/>');
+  case 'flash':return s('<rect x="25" y="3" width="14" height="13" rx="1.5" fill="url(#gm)" stroke="#a9b4c2"/><rect x="28" y="7" width="3" height="3" fill="#a9b4c2"/><rect x="33" y="7" width="3" height="3" fill="#a9b4c2"/><rect x="20" y="15" width="24" height="44" rx="5" fill="url(#gb)"/><rect x="24" y="24" width="16" height="22" rx="2" fill="rgba(255,255,255,.55)"/><circle cx="32" cy="53" r="2" fill="#fff"/>');
+  case 'disk':return s('<rect x="6" y="14" width="52" height="36" rx="5" fill="url(#gt)"/><rect x="6" y="38" width="52" height="12" rx="4" fill="#c4cbd8"/><circle cx="50" cy="44" r="2.4" fill="#8fd3b0"/><text x="22" y="32" font-family="Arial,sans-serif" font-weight="700" font-size="13" fill="#5b6476">C:</text><path d="M12 44h26" stroke="#99a3b5" stroke-width="2" stroke-linecap="round"/>');
+  case 'writer':return s(pg+'<path d="M19 20h18M19 25h22M19 30h16" stroke="#a9b8cf" stroke-width="2.2" stroke-linecap="round"/><path d="M30 50l3-9 16-16 6 6-16 16z" fill="#f6d06b" stroke="#c9a347" stroke-width="1"/><path d="M30 50l3-9 6 6z" fill="#f2c9a8"/><path d="M45 29l6 6" stroke="#ee9f97" stroke-width="3"/>');
+  case 'explorer':return s('<path d="M5 15a4 4 0 0 1 4-4h14.5a4 4 0 0 1 3 1.3L30 16h25a4 4 0 0 1 4 4v28H5z" fill="url(#fb)"/><path d="M4 26a4 4 0 0 1 4-4h48a4 4 0 0 1 4 4.3l-1.8 24a4 4 0 0 1-4 3.7H9.8a4 4 0 0 1-4-3.7L4 26.3z" fill="url(#ff)"/><circle cx="36" cy="37" r="9" fill="#eaf4ff" stroke="#7a9fdc" stroke-width="3.5"/><path d="M42.5 43.5l8 8" stroke="#7a9fdc" stroke-width="5" stroke-linecap="round"/>');
+  case 'ram':return s('<rect x="4" y="18" width="56" height="24" rx="3" fill="#8fd3b0"/><rect x="9" y="22" width="9" height="12" rx="1" fill="#4a5470"/><rect x="21" y="22" width="9" height="12" rx="1" fill="#4a5470"/><rect x="34" y="22" width="9" height="12" rx="1" fill="#4a5470"/><rect x="46" y="22" width="9" height="12" rx="1" fill="#4a5470"/><path d="M8 42v6M13 42v6M18 42v6M23 42v6M28 42v6M36 42v6M41 42v6M46 42v6M51 42v6M56 42v6" stroke="#e8c060" stroke-width="2.4"/>');
+  case 'extdisk':return s('<rect x="12" y="8" width="34" height="46" rx="6" fill="url(#gt)"/><rect x="16" y="12" width="26" height="30" rx="3" fill="rgba(255,255,255,.35)"/><circle cx="29" cy="48" r="2.2" fill="#8fd3b0"/><path d="M46 46q10 0 10 8" stroke="#99a3b5" stroke-width="3" fill="none"/><rect x="52" y="53" width="8" height="6" rx="1" fill="url(#gm)"/>');
+  case 'laptop':return s('<rect x="10" y="8" width="44" height="30" rx="3" fill="#7f8db8"/><rect x="13" y="11" width="38" height="24" rx="1.5" fill="#dcebff"/><path d="M4 40h56l-4 10H8z" fill="url(#gt)"/><rect x="5" y="43" width="6" height="3" rx=".8" fill="#4a5470"/><rect x="26" y="42" width="12" height="2" rx="1" fill="#99a3b5"/>');
+  case 'phone':return s('<rect x="18" y="4" width="28" height="56" rx="6" fill="#7f8db8"/><rect x="21" y="10" width="22" height="40" rx="2" fill="#dcebff"/><circle cx="32" cy="55" r="2.2" fill="#dcebff"/><path d="M25 20h14M25 26h10" stroke="#a9c8f5" stroke-width="2.4" stroke-linecap="round"/>');
+  case 'copy':return s(pg+'<rect x="22" y="22" width="22" height="26" rx="2" fill="#a9c8f5" stroke="#7a9fdc"/><rect x="28" y="16" width="22" height="26" rx="2" fill="#dcebff" stroke="#7a9fdc"/>'+tag('#7ea2de','copy'));
+  case 'paste':return s('<rect x="12" y="10" width="40" height="48" rx="4" fill="#e8c58f"/><rect x="22" y="6" width="20" height="9" rx="2" fill="#99a3b5"/><rect x="18" y="18" width="28" height="34" rx="2" fill="#fff"/><path d="M23 27h18M23 33h18M23 39h12" stroke="#a9b8cf" stroke-width="2.2"/>');
+  case 'restore':return s('<path d="M18 30a15 15 0 1 1 5 11" stroke="#63b48d" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M10 28l8 8 6-9z" fill="#63b48d"/>');
+  case 'trashf':return s('<path d="M13 19h38l-3.2 35a4 4 0 0 1-4 3.6H20.2a4 4 0 0 1-4-3.6z" fill="url(#gt)"/><rect x="20" y="8" width="14" height="16" rx="1" fill="#fff" stroke="#c9d0db" transform="rotate(-12 27 16)"/><rect x="30" y="7" width="13" height="15" rx="1" fill="#dcebff" stroke="#a9c8f5" transform="rotate(10 36 14)"/><path d="M24 27l1 24M32 27v24M40 27l-1 24" stroke="rgba(255,255,255,.55)" stroke-width="2.4" stroke-linecap="round"/><rect x="9" y="17" width="46" height="5" rx="2.5" fill="url(#gg)"/>');
+  case 'ssd':return s('<rect x="8" y="12" width="48" height="40" rx="5" fill="#4a5470"/><rect x="12" y="16" width="40" height="32" rx="3" fill="#7f8db8"/><text x="32" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="12" fill="#fff">SSD</text><rect x="16" y="52" width="32" height="4" rx="1" fill="#e8c060"/>');
+  case 'card':return s('<path d="M16 6h26l8 8v42a3 3 0 0 1-3 3H16a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z" fill="#7a9fdc"/><rect x="18" y="8" width="4" height="9" rx="1" fill="#e8c060"/><rect x="25" y="8" width="4" height="9" rx="1" fill="#e8c060"/><rect x="32" y="8" width="4" height="9" rx="1" fill="#e8c060"/><rect x="17" y="30" width="30" height="20" rx="2" fill="#fff"/><text x="32" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="9" fill="#5b6476">32 GB</text>');
+  case 'cloud':return s('<path d="M18 46a11 11 0 0 1-1-22 15 15 0 0 1 28-4 12 12 0 0 1 2 26z" fill="#dcebff" stroke="#a9c8f5" stroke-width="2"/><path d="M32 40V27M26 32l6-6 6 6" stroke="#7a9fdc" stroke-width="3" fill="none" stroke-linecap="round"/>');
+  case 'pres':return s(pg+'<rect x="18" y="18" width="28" height="18" rx="2" fill="#f6c7a2"/><path d="M22 32l6-6 5 4 7-8" stroke="#e48b22" stroke-width="2" fill="none"/>'+tag('#e7a06a','odp'));
+  case 'browser':return s('<circle cx="32" cy="32" r="25" fill="#dcebff" stroke="#7a9fdc" stroke-width="3"/><path d="M7 32h50M32 7c-9 8-9 42 0 50M32 7c9 8 9 42 0 50M12 18h40M12 46h40" stroke="#7a9fdc" stroke-width="2.4" fill="none"/>');
+  case 'mail':return s('<rect x="6" y="14" width="52" height="36" rx="5" fill="#fff" stroke="#a9b8cf" stroke-width="2"/><path d="M8 17l24 18 24-18" stroke="#ee9f97" stroke-width="3" fill="none" stroke-linejoin="round"/>');
+  case 'pic':return `<svg viewBox="0 0 40 28" aria-hidden="true" style="border-radius:8px">${P[p]}</svg>`;
+ }
+}
+const DEFS=`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2ad4c"/><stop offset="1" stop-color="#c48a2a"/></linearGradient>
+<linearGradient id="ff" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbd987"/><stop offset="1" stop-color="#eeb648"/></linearGradient>
+<linearGradient id="gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9eef5"/></linearGradient>
+<linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9c8f5"/><stop offset="1" stop-color="#7a9fdc"/></linearGradient>
+<linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f5f8"/><stop offset="1" stop-color="#a9b4c2"/></linearGradient>
+<linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4cbd8"/><stop offset="1" stop-color="#99a3b5"/></linearGradient>
+<linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9eabba"/><stop offset=".5" stop-color="#d3dbe4"/><stop offset="1" stop-color="#8a97a7"/></linearGradient>
+<linearGradient id="gv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9b3d6"/><stop offset="1" stop-color="#8f88b5"/></linearGradient>
+<linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8b2f2"/><stop offset="1" stop-color="#9d80df"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb4ea"/><stop offset="1" stop-color="#d6ecfb"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d86b8"/><stop offset="1" stop-color="#0f4f78"/></linearGradient><linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cc46a"/><stop offset="1" stop-color="#4f8f3a"/></linearGradient><radialGradient id="sunr"><stop offset="0" stop-color="#fff3b0"/><stop offset=".6" stop-color="#ffd23f"/><stop offset="1" stop-color="#f4a62a"/></radialGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="1.6" stdDeviation="1.4" flood-color="#000" flood-opacity=".3"/></filter>
+</defs></svg>`;
+document.body.insertAdjacentHTML('afterbegin',DEFS);
+const spk='<svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#16263a"/><path d="M16 8q3 4 0 8M18.5 5.5q5 6.5 0 13" stroke="#16263a" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+const fi=(k,n,p,extra='')=>`<span class="fi" ${extra}>${ic(k,p)}<span>${n}</span></span>`;
+
+/* ---------- μαθήματα ---------- */
+Object.assign(P,{
+ apple:'<rect width="40" height="28" fill="#fbe9e4"/><path d="M20 9q-6-4-10 1-4 6 0 13 4 5 10 2 6 3 10-2 4-7 0-13-4-5-10-1z" fill="#e4574b"/><path d="M20 9q0-4 3-6" stroke="#6b4226" stroke-width="1.6" fill="none"/><path d="M21 6q5-3 7 1-4 2-7-1z" fill="#5aa85f"/><ellipse cx="15" cy="13" rx="2" ry="3" fill="rgba(255,255,255,.4)"/>',
+ orange:'<rect width="40" height="28" fill="#fff3dc"/><circle cx="20" cy="15" r="9" fill="#f6a23a"/><circle cx="20" cy="15" r="9" fill="none" stroke="#e48b22" stroke-width="1"/><path d="M20 6q2-3 5-2-1 3-5 2z" fill="#5aa85f"/><circle cx="17" cy="12" r="1.6" fill="rgba(255,255,255,.45)"/>',
+ pear:'<rect width="40" height="28" fill="#eef6df"/><path d="M20 7q-3 0-3 5 0 3-4 6-2 5 3 7h8q5-2 3-7-4-3-4-6 0-5-3-5z" fill="#b9d36a"/><path d="M20 7q0-3 2-4" stroke="#6b4226" stroke-width="1.4" fill="none"/>'
+});
+const SIZES=[['image','JPEG','sea|jpeg','5 MB',5000,'Φωτογραφίες, μικρό μέγεθος'],['image','PNG','flower|png','20 MB',20000,'Ζωγραφιές, εικόνες για μεγέθυνση'],['image','GIF','sun|gif','200 KB',200,'Κινούμενη εικόνα, μικρή ποιότητα'],['video','MP4','','30 MB',30000,'Βίντεο: πολλές εικόνες και ήχος'],['audio','WAV','|wav','10 MB',10000,'Ήχος, πιο μεγάλο'],['audio','MP3','','2 MB',2000,'Ήχος, πιο μικρό από το WAV'],['text','ODT','','40 KB',40,'Κείμενο μίας σελίδας']];
+const L=[
+{t:'Μορφές και μεγέθη αρχείων',d:'Ποια αρχεία είναι μεγάλα και ποια μικρά',i:['video'],
+ th:[
+  {h:'Ψηφιακό περιεχόμενο',p:['Με το πληκτρολόγιο γράφω <b>κείμενο</b>, με την κάμερα τραβάω <b>φωτογραφία</b> ή <b>βίντεο</b> και με το μικρόφωνο <b>ηχογραφώ</b>.','Η φωτογραφία βγαίνει συνήθως σε μορφή <b>jpg</b> και το βίντεο σε <b>mp4</b>. Το αρχείο μπαίνει μόνο του σε φάκελο, π.χ. στις «Εικόνες».'],tip:'Με μια εφαρμογή εικόνας μπορώ να αλλάξω μια εικόνα από <b>png</b> σε <b>jpg</b>.',
+   pic:()=>`${fi('camera','Κάμερα')}<span class="arrow">→</span>${fi('image','Φωτογραφία.jpg','apple|jpg')}${fi('video','Βίντεο.mp4')}`},
+  {h:'Πόσο μεγάλο είναι κάθε αρχείο;',p:['Κάθε μορφή αρχείου έχει διαφορετικό <b>μέγεθος</b>. Το μέγεθος εξαρτάται και από το περιεχόμενο.','Ένα <b>βίντεο</b> είναι πολύ μεγάλο, γιατί έχει πολλές εικόνες και ήχο. Ένα <b>κείμενο</b> είναι πολύ μικρό.'],tip:'Τα μεγέθη είναι περίπου: 1 φωτογραφία, 1 λεπτό ήχου ή βίντεο, 1 σελίδα κειμένου.',
+   wide:1,pic:()=>`<div class="sz">${SIZES.map(([i,f,p,sz,n,d])=>`<div class="szr"><span class="szi">${ic(i,p)}</span><b>${f}</b><span class="szb"><i style="width:${Math.max(3,Math.log10(n)/Math.log10(30000)*100)}%"></i></span><span class="szv">${sz}</span><small>${d}</small></div>`).join('')}</div>`}
+ ],
+ ex:[
+  {k:'sort',h:'KB ή MB;',say:'Πάτα ένα αρχείο και μετά το κουτί με το μέγεθός του.',b:[['','Μερικά KB'],['','Μερικά MB']],
+   it:[['text','Κείμενο.odt','',0],['image','Φωτογραφία.jpg','apple|jpg',1],['image','Σκίτσο.gif','sun|gif',0],['video','Γιορτή.mp4','',1],['audio','Τραγούδι.mp3','',1],['image','Ζωγραφιά.png','flower|png',1],['audio','Ηχογράφηση.wav','|wav',1]]},
+  {k:'sim',h:'Βρίσκω το μικρότερο αρχείο',say:'Στον φάκελο «Φρούτο-εργασία» δες τα μεγέθη και βρες ποιο αρχείο είναι το μικρότερο.',id:'smallest',w:['view','list','small'],
+   st:['Κάνε <b>κλικ</b> στο κουμπί <b>Προβολή</b>.','Διάλεξε <b>Λίστα</b>, για να δεις τα μεγέθη.','Κάνε <b>κλικ</b> στο <b>μικρότερο</b> αρχείο.']}
+ ],
+ q:[
+  {q:'Ποια μορφή αρχείου έχει συνήθως μέγεθος μερικά KB;',o:[['text','Κείμενο ODT',1,''],['video','Βίντεο MP4',0,''],['image','Εικόνα PNG',0,'flower|png']]},
+  {q:'Ποιο αρχείο ήχου είναι πιο μικρό;',o:[['audio','WAV',0,'|wav'],['audio','MP3',1,'']]},
+  {q:'Ένα κείμενο δέκα σελίδων χωρίς εικόνες είναι μικρότερο από μία φωτογραφία. Σωστό ή λάθος;',o:[['','Σωστό',1],['','Λάθος']]}
+ ]},
+{t:'Αντιγραφή και μετακίνηση',d:'Αντιγραφή, Αποκοπή, Επικόλληση',i:['copy'],
+ th:[
+  {h:'Αντιγραφή',p:['Με την <b>αντιγραφή</b> το αρχείο μένει εκεί που ήταν και ένα <b>αντίγραφό</b> του μπαίνει σε άλλον φάκελο.','1. Επιλέγω το αρχείο ή κάνω <b>δεξί κλικ</b> πάνω του.<br>2. Διαλέγω <b>Αντιγραφή</b>.<br>3. Ανοίγω τον φάκελο όπου θα μπει, π.χ. από την αριστερή στήλη.<br>4. Κάνω δεξί κλικ μέσα του και διαλέγω <b>Επικόλληση</b>.'],
+   pic:()=>`<div class="mv"><div>${fi('folder','Εικόνες')}<div class="mvin">${ic('image','apple|jpg')}</div></div><span class="arrow">→ αντίγραφο →</span><div>${fi('folder','Φρούτο-εργασία')}<div class="mvin">${ic('image','apple|jpg')}</div></div></div>`},
+  {h:'Μετακίνηση',p:['Με τη <b>μετακίνηση</b> το αρχείο <b>φεύγει</b> από εκεί που ήταν και πάει σε άλλον φάκελο.','Κάνω τα ίδια 4 βήματα, με μία διαφορά: στο 2ο βήμα διαλέγω <b>Αποκοπή</b> αντί για Αντιγραφή.'],
+   pic:()=>`<div class="mv"><div>${fi('folder','Εικόνες')}<div class="mvin" style="opacity:.25">${ic('image','orange|jpg')}</div></div><span class="arrow">→ μετακίνηση →</span><div>${fi('folder','Φρούτο-εργασία')}<div class="mvin">${ic('image','orange|jpg')}</div></div></div>`},
+  {h:'Με το μενού Επεξεργασία',p:['Αντί για δεξί κλικ, μπορώ να χρησιμοποιήσω το μενού <b>Επεξεργασία</b>.','1. Κάνω <b>ένα κλικ</b> στο αρχείο για να το επιλέξω.<br>2. <b>Επεξεργασία → Αντιγραφή</b> (ή <b>Αποκοπή</b>).<br>3. Ανοίγω τον φάκελο όπου θα μπει.<br>4. <b>Επεξεργασία → Επικόλληση</b>.'],
+   pic:()=>`<div class="win" style="width:100%;overflow:visible"><div class="tb"><span class="ti">${ic('explorer')}</span><span>Εξερευνητής αρχείων</span><span class="ctl"><span>—</span><span>☐</span><span>✕</span></span></div><div class="menu"><button tabindex="-1">Αρχείο</button><button tabindex="-1" style="background:rgba(0,0,0,.08)">Επεξεργασία</button><button tabindex="-1">Προβολή</button><div class="drop" style="left:62px;position:absolute"><button tabindex="-1">${ic('cut')} Αποκοπή</button><button tabindex="-1" style="background:#cce8ff">${ic('copy')} Αντιγραφή</button><button tabindex="-1">${ic('paste')} Επικόλληση</button></div></div><div style="height:150px;background:#fff;padding:10px;display:flex;justify-content:flex-end">${fi('image','Αχλάδι','pear|jpg').replace('class="fi"','class="fi sel" style="color:#1b1b1b"')}</div></div>`}
+ ],
+ ex:[
+  {k:'sim',h:'Αντιγράφω το «Μήλο»',say:'Αντίγραψε τη φωτογραφία «Μήλο» στον φάκελο «Φρούτο-εργασία».',id:'copy',w:['rc:file','copy','fold','rc:area','paste','pics'],
+   st:['Κάνε <b>δεξί κλικ</b> στη φωτογραφία «Μήλο». <small>(Σε ταμπλέτα: πάτα πάνω της.)</small>','Διάλεξε <b>Αντιγραφή</b>.','Στην <b>αριστερή στήλη</b> κάνε κλικ στον φάκελο «Φρούτο-εργασία» για να ανοίξει.','Κάνε <b>δεξί κλικ</b> σε ένα άδειο σημείο του φακέλου.','Διάλεξε <b>Επικόλληση</b>.','Στην αριστερή στήλη κάνε κλικ στις «Εικόνες». Είναι ακόμα εκεί το «Μήλο»;']},
+  {k:'sim',h:'Μετακινώ το «Πορτοκάλι»',say:'Μετακίνησε τη φωτογραφία «Πορτοκάλι» στον φάκελο «Φρούτο-εργασία».',id:'move',w:['rc:file','cut','fold','rc:area','paste','pics'],
+   st:['Κάνε <b>δεξί κλικ</b> στη φωτογραφία «Πορτοκάλι». <small>(Σε ταμπλέτα: πάτα πάνω της.)</small>','Διάλεξε <b>Αποκοπή</b>.','Στην <b>αριστερή στήλη</b> κάνε κλικ στον φάκελο «Φρούτο-εργασία» για να ανοίξει.','Κάνε <b>δεξί κλικ</b> σε ένα άδειο σημείο του φακέλου.','Διάλεξε <b>Επικόλληση</b>.','Στην αριστερή στήλη κάνε κλικ στις «Εικόνες». Είναι ακόμα εκεί το «Πορτοκάλι»;']},
+  {k:'sim',h:'Αντιγράφω από την Επεξεργασία',say:'Αντίγραψε το «Αχλάδι» στον φάκελο «Φρούτο-εργασία», αυτή τη φορά από το μενού Επεξεργασία.',id:'mcopy',w:['file','edit','copy','fold','edit','paste','pics'],
+   st:['Κάνε <b>ένα κλικ</b> στη φωτογραφία «Αχλάδι» για να την επιλέξεις.','Κάνε κλικ στο μενού <b>Επεξεργασία</b>.','Διάλεξε <b>Αντιγραφή</b>.','Στην αριστερή στήλη κάνε κλικ στον φάκελο «Φρούτο-εργασία».','Κάνε ξανά κλικ στο μενού <b>Επεξεργασία</b>.','Διάλεξε <b>Επικόλληση</b>.','Στην αριστερή στήλη κάνε κλικ στις «Εικόνες». Είναι ακόμα εκεί το «Αχλάδι»;']},
+  {k:'sim',h:'Μετακινώ από την Επεξεργασία',say:'Μετακίνησε το «Μήλο» στον φάκελο «Φρούτο-εργασία» από το μενού Επεξεργασία.',id:'mmove',w:['file','edit','cut','fold','edit','paste','pics'],
+   st:['Κάνε <b>ένα κλικ</b> στη φωτογραφία «Μήλο» για να την επιλέξεις.','Κάνε κλικ στο μενού <b>Επεξεργασία</b>.','Διάλεξε <b>Αποκοπή</b>.','Στην αριστερή στήλη κάνε κλικ στον φάκελο «Φρούτο-εργασία».','Κάνε ξανά κλικ στο μενού <b>Επεξεργασία</b>.','Διάλεξε <b>Επικόλληση</b>.','Στην αριστερή στήλη κάνε κλικ στις «Εικόνες». Είναι ακόμα εκεί το «Μήλο»;']}
+ ],
+ q:[
+  {q:'Θέλω το αρχείο να μείνει εδώ και να έχω κι ένα αντίγραφο αλλού. Τι διαλέγω;',o:[['','Αντιγραφή',1],['','Αποκοπή'],['','Διαγραφή']]},
+  {q:'Τι διαλέγω στο 2ο βήμα για να μετακινήσω ένα αρχείο;',o:[['','Αντιγραφή'],['','Αποκοπή',1],['','Ιδιότητες']]},
+  {q:'Με ποια επιλογή μπαίνει το αρχείο στον νέο φάκελο;',o:[['','Μετονομασία'],['','Ανανέωση'],['','Επικόλληση',1]]}
+ ]},
+{t:'Διαγραφή και Κάδος ανακύκλωσης',d:'Σβήνω αρχεία και τα φέρνω πίσω',i:['trashf'],
+ th:[
+  {h:'Διαγράφω ένα αρχείο ή φάκελο',p:['Κάνω <b>δεξί κλικ</b> πάνω στο αρχείο ή τον φάκελο και διαλέγω <b>Διαγραφή</b>.','Υπάρχει κι άλλος τρόπος: το επιλέγω και πατάω το πλήκτρο <b>Delete</b> στο πληκτρολόγιο.'],
+   pic:()=>`${fi('folder','Φρούτο-εικόνες')}<span class="arrow">→</span><span class="kbd">Delete</span><span class="arrow">→</span>${fi('trashf','Κάδος')}`},
+  {h:'Ο Κάδος ανακύκλωσης',p:['Όταν διαγράφω κάτι, αυτό δεν χάνεται αμέσως. Πηγαίνει σε έναν ειδικό φάκελο, τον <b>Κάδο ανακύκλωσης</b>, στην επιφάνεια εργασίας.','Ανοίγω τον Κάδο με <b>διπλό κλικ</b> και κάνω <b>Επαναφορά</b>. Έτσι το αρχείο γυρνάει στον φάκελο όπου ήταν.'],tip:'Αν <b>αδειάσω</b> τον Κάδο, όλα όσα έχει μέσα διαγράφονται <b>οριστικά</b>.',
+   pic:()=>`${fi('trash','Άδειος κάδος')}${fi('trashf','Γεμάτος κάδος')}<span class="arrow">→ Επαναφορά →</span>${fi('folder','Φρούτο-εικόνες')}`}
+ ],
+ ex:[
+  {k:'sim',h:'Διαγράφω και επαναφέρω',say:'Διάγραψε τον φάκελο «Φρούτο-εικόνες» και μετά φέρ’ τον πίσω από τον Κάδο.',id:'restore',w:['rc:fold','del','dbl:bin','rc:item','restore'],
+   st:['Κάνε <b>δεξί κλικ</b> στον φάκελο «Φρούτο-εικόνες». <small>(Σε ταμπλέτα: πάτα πάνω του.)</small>','Διάλεξε <b>Διαγραφή</b>.','Κάνε <b>διπλό κλικ</b> στον <b>Κάδο ανακύκλωσης</b>.','Κάνε <b>δεξί κλικ</b> στον φάκελο μέσα στον Κάδο.','Διάλεξε <b>Επαναφορά</b>.']},
+  {k:'sim',h:'Πλήκτρο Delete και άδειασμα',say:'Σβήσε το «Αχλάδι» με το πλήκτρο Delete και μετά άδειασε τον Κάδο.',id:'empty',w:['pear','delkey','dbl:bin','empty','yes'],
+   st:['Κάνε <b>ένα κλικ</b> στη φωτογραφία «Αχλάδι» για να την επιλέξεις.','Πάτα το πλήκτρο <b>Delete</b> (στο πληκτρολόγιο ή στην οθόνη).','Κάνε <b>διπλό κλικ</b> στον <b>Κάδο ανακύκλωσης</b>.','Πάτα <b>Άδειασμα κάδου</b>.','Ο υπολογιστής ρωτάει αν είσαι σίγουρος. Πάτα <b>Ναι</b>.']}
+ ],
+ q:[
+  {q:'Πού πάει ένα αρχείο όταν το διαγράφω;',o:[['trashf','Στον Κάδο ανακύκλωσης',1,''],['folder','Στα Έγγραφα',0,''],['flash','Στη μνήμη φλας',0,'']]},
+  {q:'Πώς φέρνω πίσω ένα αρχείο από τον Κάδο;',o:[['','Με Επαναφορά',1],['','Με Άδειασμα κάδου'],['','Κλείνοντας τον υπολογιστή']]},
+  {q:'Άδειασα τον Κάδο. Τι έγινε με τα αρχεία του;',o:[['','Γύρισαν στον φάκελό τους'],['','Διαγράφηκαν οριστικά',1],['','Μπήκαν στη μνήμη φλας']]}
+ ]},
+{t:'Μέσα αποθήκευσης και νέφος',d:'Δίσκοι, κάρτες, νέφος, αντίγραφα ασφαλείας',i:['cloud'],
+ th:[
+  {h:'Πού αποθηκεύω;',p:['<b>Δίσκος αποθήκευσης:</b> μέσα στον υπολογιστή ή εξωτερικός, με πολλά GB. Υπάρχει ο σκληρός δίσκος <b>HDD</b> και ο δίσκος <b>SSD</b>, που είναι πιο γρήγορος.','<b>Μνήμη φλας:</b> μικρή και φτηνή, για να μεταφέρω αρχεία. <b>Κάρτα μνήμης:</b> στις κάμερες και στα κινητά.'],
+   pic:()=>`${fi('disk','HDD')}${fi('ssd','SSD')}${fi('extdisk','Εξωτερικός δίσκος')}${fi('flash','Μνήμη φλας')}${fi('card','Κάρτα μνήμης')}`},
+  {h:'Το νέφος (cloud)',p:['Το <b>νέφος</b> είναι υπηρεσία του διαδικτύου. Αποθηκεύω τα αρχεία μου σε έναν υπολογιστή του διαδικτύου.','Με το <b>όνομα χρήστη</b> και τον <b>κωδικό</b> μου τα ανοίγω από οποιονδήποτε υπολογιστή. Το Πανελλήνιο Σχολικό Δίκτυο έχει γι’ αυτό την υπηρεσία <b>+γραφίς</b>.'],
+   pic:()=>`${fi('laptop','Σχολείο')}<span class="arrow">⇄</span>${fi('cloud','Νέφος')}<span class="arrow">⇄</span>${fi('laptop','Σπίτι')}`},
+  {h:'Αντίγραφα ασφαλείας',p:['Όλα τα μέσα αποθήκευσης μπορεί να <b>χαλάσουν</b>.','Γι’ αυτό κρατάω <b>αντίγραφα ασφαλείας</b> (backups) των σημαντικών αρχείων μου σε άλλο μέσο. Με αυτά τα ξαναβρίσκω αν χαλάσει ο δίσκος ή αν μπει ιός.'],
+   pic:()=>`${fi('folder','Σημαντικά')}<span class="arrow">→ αντίγραφο →</span>${fi('extdisk','Εξωτερικός δίσκος')}`}
+ ],
+ ex:[
+  {k:'sort',h:'Ποιο μέσο ταιριάζει;',say:'Πάτα κάθε κάρτα και μετά το μέσο αποθήκευσης που ταιριάζει.',b:[['disk','Δίσκος'],['flash','Μνήμη φλας'],['card','Κάρτα μνήμης'],['cloud','Νέφος']],
+   it:[['','Μέσα στον υπολογιστή, με πολλά GB','',0],['','Πάω την εργασία στο σπίτι της φίλης μου','',1],['','Η φωτογραφική μηχανή κρατάει εκεί τις φωτογραφίες','',2],['','Ανοίγω τα αρχεία από όποιον υπολογιστή, με τον κωδικό μου','',3]]},
+  {k:'sim',h:'Κάνω αντίγραφο ασφαλείας',say:'Αντίγραψε τον φάκελο «Σημαντικά» στον εξωτερικό δίσκο.',id:'backup',w:['rc:file','copy','ext','rc:area','paste'],
+   st:['Κάνε <b>δεξί κλικ</b> στον φάκελο «Σημαντικά». <small>(Σε ταμπλέτα: πάτα πάνω του.)</small>','Διάλεξε <b>Αντιγραφή</b>.','Στην αριστερή στήλη κάνε κλικ στον <b>Εξωτερικό δίσκο (F:)</b>.','Κάνε <b>δεξί κλικ</b> σε ένα άδειο σημείο της δεξιάς στήλης.','Διάλεξε <b>Επικόλληση</b>.']}
+ ],
+ q:[
+  {q:'Ποιος δίσκος λειτουργεί πιο γρήγορα;',o:[['ssd','SSD',1,''],['disk','HDD',0,'']]},
+  {q:'Τι χρειάζομαι για να ανοίξω τα αρχεία μου από το νέφος;',o:[['','Όνομα χρήστη και κωδικό',1],['','Μια κάρτα μνήμης'],['','Έναν σαρωτή']]},
+  {q:'Γιατί κρατάμε αντίγραφα ασφαλείας;',o:[['','Για να γίνουν τα αρχεία πιο μικρά'],['','Για να τα ξαναβρούμε αν χαλάσει η συσκευή',1],['','Για να αλλάξει το χρώμα τους']]}
+ ]},
+{t:'Αρχεία από το διαδίκτυο και email',d:'Αποθηκεύω εικόνα, στέλνω συνημμένο',i:['mail'],
+ th:[
+  {h:'Αποθηκεύω μια εικόνα',p:['Τις εικόνες που βρίσκω στο διαδίκτυο μπορώ να τις αποθηκεύσω στον υπολογιστή μου.','Κάνω <b>δεξί κλικ</b> στην εικόνα → <b>Αποθήκευση εικόνας ως…</b> Διαλέγω <b>πού</b> θα αποθηκευτεί και <b>τι όνομα</b> θα έχει και πατάω <b>Αποθήκευση</b>.'],tip:'Πριν χρησιμοποιήσω μια εικόνα, κοιτάζω αν επιτρέπεται και γράφω από πού την πήρα.',
+   pic:()=>`<div class="cm" style="position:static"><button tabindex="-1">Άνοιγμα εικόνας σε νέα καρτέλα</button><button tabindex="-1" style="background:#cce8ff">Αποθήκευση εικόνας ως…</button><button tabindex="-1">Αντιγραφή εικόνας</button></div>`},
+  {h:'Στέλνω ένα αρχείο με email',p:['Στο μήνυμά μου πατάω <b>Προσθήκη συνημμένου</b> 📎, διαλέγω το αρχείο και πατάω <b>Άνοιγμα</b>. Μετά πατάω <b>Αποστολή</b>.','Το αρχείο που στέλνω μαζί με το μήνυμα λέγεται <b>συνημμένο</b>.'],tip:'<b>Προσοχή!</b> Δεν ανοίγω συνημμένα από αγνώστους ή αρχεία που δεν είμαι σίγουρος ότι είναι ασφαλή. Μπορεί να έχουν ιό.',
+   pic:()=>`${fi('mail','Μήνυμα')}<span class="arrow">+ 📎</span>${fi('pres','Ολυμπιακοί αγώνες')}`}
+ ],
+ ex:[
+  {k:'sim',h:'Αποθηκεύω εικόνα από το διαδίκτυο',say:'Αποθήκευσε την εικόνα της γάτας στον φάκελο «Εικόνες» με το όνομα «Γάτα».',id:'saveimg',w:['rc:img','saveas','pics','name','ok'],
+   st:['Κάνε <b>δεξί κλικ</b> στην εικόνα. <small>(Σε ταμπλέτα: πάτα πάνω της.)</small>','Διάλεξε <b>Αποθήκευση εικόνας ως…</b>','Στην αριστερή στήλη κάνε κλικ στις <b>Εικόνες</b>.','Διάλεξε το όνομα <b>Γάτα</b>.','Πάτα <b>Αποθήκευση</b>.']},
+  {k:'sim',h:'Στέλνω την παρουσίαση',say:'Στείλε την παρουσίαση «Ολυμπιακοί αγώνες» στη δασκάλα σου ως συνημμένο.',id:'attach',w:['att','file','ok','send'],
+   st:['Πάτα <b>Προσθήκη συνημμένου</b> 📎.','Κάνε <b>κλικ</b> στο αρχείο «Ολυμπιακοί αγώνες».','Πάτα <b>Άνοιγμα</b>.','Το συνημμένο μπήκε! Πάτα <b>Αποστολή</b>.']}
+ ],
+ q:[
+  {q:'Τι διαλέγω με δεξί κλικ για να κρατήσω μια εικόνα από το διαδίκτυο;',o:[['','Αποθήκευση εικόνας ως…',1],['','Ανανέωση'],['','Διαγραφή']]},
+  {q:'Πώς λέγεται το αρχείο που στέλνω μαζί με ένα email;',o:[['','Σελιδοδείκτης'],['','Συνημμένο',1],['','Κάδος']]},
+  {q:'Μου ήρθε email από άγνωστο με ένα παράξενο συνημμένο. Τι κάνω;',o:[['','Το ανοίγω αμέσως'],['','Το στέλνω σε φίλους'],['','Δεν το ανοίγω και ρωτάω έναν μεγάλο',1]]}
+ ]}
+];
+
+/* ---------- προσομοιώσεις ---------- */
+const appWin=(title,body,menu,icon,closeT)=>`<div class="win"><div class="tb"><span class="ti">${ic(icon||'text')}</span><span>${title}</span><span class="ctl"><span>—</span><span>☐</span><span ${closeT?`data-t="${closeT}" role="button" aria-label="Κλείσιμο"`:''}>✕</span></span></div>${menu||''}${body}</div>`;
+const task=(app,time='12:30')=>`<div class="task"><span class="st"><svg viewBox="0 0 20 20" width="16"><circle cx="10" cy="10" r="7" fill="#0067c0"/><circle cx="10" cy="10" r="3" fill="#fff"/></svg></span><span class="ap ${app==='folder'?'on':''}">${ic('explorer')}</span><span class="ap ${app==='web'?'on':''}">${ic('browser')}</span><span class="ap ${app==='mail'?'on':''}">${ic('mail')}</span><span class="clk">${time}<br>21/12</span></div>`;
+const LOC=[['desk','Επιφάνεια εργασίας','folder'],['docs','Έγγραφα','folder'],['pics','Εικόνες','folder'],['music','Μουσική','folder'],['c','Τοπικός δίσκος (C:)','disk']];
+function expl(o){
+ let locs=LOC.concat(o.ext?[['f','Εξωτερικός δίσκος (F:)','extdisk']]:[]);
+ if(o.more)locs.splice(3,0,...o.more);
+ const left=`<div class="fnav"><div class="h">Τοποθεσίες</div>${locs.map(([k,n,i,sub])=>`<button class="ni ${o.sel===k?'on':''} ${sub?'sub':''}" data-t="${(o.lt||{})[k]||'x'}"><span>${ic(i)}</span><span>${n}</span></button>`).join('')}</div>`;
+ const crumbs=o.path.map((p,i)=>`<span>${p}</span>${i<o.path.length-1?'<span style="color:#9a9a9a">›</span>':''}`).join('');
+ const bar=`<div class="fbar"><button class="nb" data-t="${o.back||'x'}" aria-label="Πίσω">←</button><span class="nb">→</span><div class="addr"><span style="width:18px;flex:none">${ic(o.sel==='f'?'extdisk':o.bin?'trashf':'folder')}</span>${crumbs}</div><button class="nb zb" data-z="-1" aria-label="Σμίκρυνση εικονιδίων">−</button><button class="nb zb" data-z="1" aria-label="Μεγέθυνση εικονιδίων">+</button><button class="vb" data-t="${o.viewT||'x'}">${o.list?'☰':'▦'} Προβολή</button></div>`;
+ const mb=`<div class="menu"><button data-t="x">Αρχείο</button><button data-t="${o.et||'x'}" ${o.edrop?'style="background:rgba(0,0,0,.08)"':''}>Επεξεργασία</button><button data-t="x">Προβολή</button>${o.edrop?`<div class="drop" style="left:62px">${o.edrop}</div>`:''}</div>`;
+ return `<div class="win fd fx"><div class="tb"><span class="ti">${ic(o.bin?'trashf':'explorer')}</span><span>${o.bin?'Κάδος ανακύκλωσης':'Εξερευνητής αρχείων'}</span><span class="ctl"><span>—</span><span>☐</span><span>✕</span></span></div>${o.bin?'':mb}${bar}${o.tools||''}${o.drop||''}<div class="fbody">${left}<div class="main" ${o.area?`data-t="${o.area}"`:''}>${o.items}${o.over||''}</div></div><div class="stat">${o.count} στοιχεία</div></div>`;
+}
+const D=(inner,app='folder')=>`<div class="desk">${inner}${task(app)}</div>`;
+const CM=(opts,style='')=>`<div class="cm" style="${style}">${opts.map(([n,t,i,on])=>`<button data-t="${t||'x'}" ${on?'style="background:#cce8ff"':''}>${i?ic(i):''}${n}</button>`).join('')}</div>`;
+const toast=t=>`<div class="toast">${t}</div>`;
+const near=(item,menu)=>`<span class="near">${item}${menu}</span>`;
+const CMn=opts=>CM(opts,'left:55%;top:70%');
+const binWin=(rows,tools)=>`<div class="win binw"><div class="tb"><span class="ti">${ic('trashf')}</span><span>Κάδος ανακύκλωσης</span><span class="ctl"><span>—</span><span>☐</span><span>✕</span></span></div><div class="tools" style="background:#fff;flex-wrap:wrap">${tools||`<span class="b">${ic('trash')} Άδειασμα κάδου</span><span class="b">${ic('restore')} Επαναφορά όλων</span>`}</div><div class="lst" style="background:#fff"><div class="lh"><span>Όνομα</span><span>Αρχική θέση</span><span>Διαγράφηκε</span></div>${rows||'<div style="padding:24px;color:#7d8098;text-align:center">Ο Κάδος είναι άδειος.</div>'}</div></div>`;
+const binRow=(i,n,p,from,t,sel,menu)=>`<div class="near" style="display:block"><button class="lr ${sel?'sel':''}" data-t="${t||'x'}"><span class="ln">${ic(i,p)}<span>${n}</span></span><span>${from}</span><span>Σήμερα 12:29</span></button>${menu||''}</div>`;
+const FRUIT=[['image','Μήλο','apple|jpg'],['image','Πορτοκάλι','orange|jpg'],['image','Αχλάδι','pear|jpg']];
+/* αντιγραφή / μετακίνηση */
+function cpSim(k,which,cut){
+ const name=which==='apple'?'Μήλο':'Πορτοκάλι';
+ const f=FRUIT.find(x=>x[1]===name);
+ const more=[['fw','Φρούτο-εργασία','folder',1]];
+ const fileMenu=CMn([['Άνοιγμα'],['Αντιγραφή',cut?'x':'copy','copy'],['Αποκοπή',cut?'cut':'x','cut'],['Διαγραφή','x','trash'],['Ιδιότητες']]);
+ const picsView=(gone,tFile,menu,lt,extra='')=>{
+  const files=FRUIT.filter(x=>!(gone&&x[1]===name)).map(([i,n,p])=>{
+   let h=fi(i,n,p,`data-t="${n===name?tFile:'x'}"`);
+   if(menu&&n===name)h=near(h.replace('class="fi"','class="fi sel"'),menu);
+   return h;}).join('');
+  return expl({path:['Εικόνες'],sel:'pics',more,lt,count:FRUIT.length-(gone?1:0),items:files,over:extra});
+ };
+ const fwView=(has,area,menu,extra='',lt)=>expl({path:['Εικόνες','Φρούτο-εργασία'],sel:'fw',more,lt,count:has?1:0,area,items:has?fi(f[0],f[1],f[2]):'<div class="empty">Ο φάκελος είναι άδειος.</div>',over:(menu||'')+extra});
+ if(k===0)return D(picsView(0,'file'));
+ if(k===1)return D(picsView(0,'x',fileMenu));
+ if(k===2)return D(picsView(0,'x','',{fw:'fold'},toast(cut?'Αποκοπή: '+name:'Αντιγραφή: '+name)));
+ if(k===3)return D(fwView(0,'area'));
+ if(k===4)return D(fwView(0,'',CM([['Προβολή'],['Επικόλληση','paste','paste'],['Νέος φάκελος','x','folder']],'left:30%;top:40px')));
+ if(k===5)return D(fwView(1,'','',toast(cut?'Το «'+name+'» μετακινήθηκε εδώ!':'Το αντίγραφο μπήκε στον φάκελο!'),{pics:'pics'}));
+ return D(picsView(cut,'x','',{},toast(cut?'Το «'+name+'» έφυγε από τις «Εικόνες».':'Το «'+name+'» έμεινε και στις «Εικόνες».')));
+}
+function cpMenu(k,name,cut){
+ const f=FRUIT.find(x=>x[1]===name);
+ const more=[['fw','Φρούτο-εργασία','folder',1]];
+ const ed=(copyT,cutT,pasteT)=>`<button data-t="${cutT}">${ic('cut')} Αποκοπή</button><button data-t="${copyT}">${ic('copy')} Αντιγραφή</button><button data-t="${pasteT}" ${pasteT==='x'&&k<5?'disabled':''}>${ic('paste')} Επικόλληση</button><button data-t="x">Επιλογή όλων</button>`;
+ const pics=(gone,tFile,sel,o={})=>expl({path:['Εικόνες'],sel:'pics',more,count:FRUIT.length-(gone?1:0),items:FRUIT.filter(x=>!(gone&&x[1]===name)).map(([i,n,p])=>{const h=fi(i,n,p,`data-t="${n===name?tFile:'x'}"`);return sel&&n===name?h.replace('class="fi"','class="fi sel"'):h}).join(''),...o});
+ const fw=(has,o={})=>expl({path:['Εικόνες','Φρούτο-εργασία'],sel:'fw',more,count:has?1:0,items:has?fi(f[0],f[1],f[2]):'<div class="empty">Ο φάκελος είναι άδειος.</div>',...o});
+ if(k===0)return D(pics(0,'file',0));
+ if(k===1)return D(pics(0,'x',1,{et:'edit'}));
+ if(k===2)return D(pics(0,'x',1,{edrop:ed(cut?'x':'copy',cut?'cut':'x','x')}));
+ if(k===3)return D(pics(0,'x',0,{lt:{fw:'fold'},over:toast((cut?'Αποκοπή: ':'Αντιγραφή: ')+name)}));
+ if(k===4)return D(fw(0,{et:'edit'}));
+ if(k===5)return D(fw(0,{edrop:ed('x','x','paste')}));
+ if(k===6)return D(fw(1,{lt:{pics:'pics'},over:toast(cut?'Το «'+name+'» μετακινήθηκε εδώ!':'Το αντίγραφο μπήκε στον φάκελο!')}));
+ return D(pics(cut,'x',0,{over:toast(cut?'Το «'+name+'» έφυγε από τις «Εικόνες».':'Το «'+name+'» έμεινε και στις «Εικόνες».')}));
+}
+/* λίστα μεγεθών */
+const FRL=[['image','Μήλο.jpg','apple|jpg','5 MB','Εικόνα JPEG'],['audio','Παροιμία.mp3','','2 MB','Ήχος MP3'],['text','Γιατί μου αρέσει.odt','','40 KB','Κείμενο'],['video','Το μήλο πέφτει.mp4','','30 MB','Βίντεο MP4']];
+function frList(selI,smallT,viewT){
+ const rows=FRL.map(([i,n,p,sz,ty],j)=>`<button class="lr ${j===selI?'sel':''}" data-t="${j===2?smallT:'x'}"><span class="ln">${ic(i,p)}<span>${n}</span></span><span>${sz}</span><span>${ty}</span></button>`).join('');
+ return expl({path:['Έγγραφα','Φρούτο-εργασία'],sel:'docs',count:4,list:1,viewT,items:`<div class="lst"><div class="lh"><span>Όνομα</span><span>Μέγεθος</span><span>Τύπος</span></div>${rows}</div>`});
+}
+const binIcon=(full,t)=>fi(full?'trashf':'trash','Κάδος ανακύκλωσης','',t?`data-t="${t}"`:'');
+const SIM={
+ smallest(k){
+  const icons=FRL.map(([i,n,p])=>fi(i,n,p,'data-t="x"')).join('');
+  if(k===0)return D(expl({path:['Έγγραφα','Φρούτο-εργασία'],sel:'docs',count:4,viewT:'view',items:icons}));
+  if(k===1)return D(expl({path:['Έγγραφα','Φρούτο-εργασία'],sel:'docs',count:4,items:icons,drop:`<div class="vdrop"><button data-t="x">▦ Εικονίδια</button><button data-t="list">☰ Λίστα</button></div>`}));
+  if(k===2)return D(frList(-1,'small','x'));
+  return D(frList(2,'x','x'));
+ },
+ copy(k){return cpSim(k,'apple',false)},
+ mcopy(k){return cpMenu(k,'Αχλάδι',false)},
+ mmove(k){return cpMenu(k,'Μήλο',true)},
+ move(k){return cpSim(k,'orange',true)},
+ restore(k){
+  const exp=fi('explorer','Εξερευνητής αρχείων','','data-t="x"');
+  let fold=fi('folder','Φρούτο-εικόνες','',`data-t="${k===0?'fold':'x'}"`);
+  if(k===1)fold=near(fold.replace('class="fi"','class="fi sel"'),CMn([['Άνοιγμα'],['Αντιγραφή','x','copy'],['Αποκοπή','x','cut'],['Διαγραφή','del','trash'],['Ιδιότητες']]));
+  if(k<=1)return D(`<div class="row">${exp}${fold}${binIcon(0,'x')}</div>`,'');
+  if(k===2)return D(`<div class="row">${exp}${binIcon(1,'bin')}</div>${toast('Ο φάκελος πήγε στον Κάδο ανακύκλωσης')}`,'');
+  if(k<=4){
+   const menu=k===4?CM([['Επαναφορά','restore','restore'],['Αποκοπή','x','cut'],['Διαγραφή','x','trash'],['Ιδιότητες']],'left:30%;top:80%'):'';
+   return D(`<div class="row">${exp}${binIcon(1,'x')}</div>${binWin(binRow('folder','Φρούτο-εικόνες','','Επιφάνεια εργασίας',k===3?'item':'x',k===4,menu))}${k===4?'<div style="height:150px"></div>':''}`,'');
+  }
+  return D(`<div class="row">${exp}${fi('folder','Φρούτο-εικόνες','','data-t="x"')}${binIcon(0,'x')}</div>${toast('Ο φάκελος γύρισε στην επιφάνεια εργασίας!')}`,'');
+ },
+ empty(k){
+  const pearT=k===0?'pear':'x';
+  const files=[['image','Μήλο','apple|jpg'],['image','Αχλάδι','pear|jpg'],['text','Σημειώσεις','']].filter(f=>!(k>=2&&f[1]==='Αχλάδι'));
+  const items=files.map(([i,n,p])=>fi(i,n,p,`data-t="${n==='Αχλάδι'?pearT:'x'}"`).replace('class="fi"',k===1&&n==='Αχλάδι'?'class="fi sel"':'class="fi"')).join('');
+  const kb=`<div class="keys"><span class="kbd">Esc</span><span class="kbd">Enter</span><button class="kbd kdel" data-t="${k===1?'delkey':'x'}">Delete</button></div>`;
+  if(k<=1)return D(expl({path:['Έγγραφα','Φρούτο-εργασία'],sel:'docs',count:files.length,items})+kb);
+  if(k===2)return D(`<div class="row">${fi('explorer','Εξερευνητής αρχείων','','data-t="x"')}${binIcon(1,'bin')}</div>${toast('Το «Αχλάδι» πήγε στον Κάδο')}`,'');
+  const tools=`<button class="b" data-t="${k===3?'empty':'x'}">${ic('trash')} Άδειασμα κάδου</button><button class="b" data-t="x">${ic('restore')} Επαναφορά όλων</button>`;
+  const conf=k===4?`<div class="win confirm"><div class="tb"><span class="ti">${ic('trash')}</span><span>Διαγραφή</span><span class="ctl"><span>✕</span></span></div><div style="padding:14px;background:#fff;color:#1b1b1b;display:flex;gap:10px;align-items:center"><span style="width:40px;flex:none">${ic('trashf')}</span><span>Θέλεις σίγουρα να διαγράψεις <b>οριστικά</b> αυτό το στοιχείο;</span></div><div style="padding:8px 12px;background:#f3f3f3;display:flex;justify-content:flex-end;gap:8px"><button class="b p" data-t="yes">Ναι</button><button class="b" data-t="x">Όχι</button></div></div>`:'';
+  const top=full=>`<div class="row">${fi('explorer','Εξερευνητής αρχείων','','data-t="x"')}${binIcon(full,'x')}</div>`;
+  if(k<=4)return D(top(1)+binWin(binRow('image','Αχλάδι','pear|jpg','Έγγραφα › Φρούτο-εργασία'),tools)+conf,'');
+  return D(top(0)+binWin('',tools.replace(/data-t="[a-z]+"/g,'data-t="x"'))+toast('Ο Κάδος άδειασε. Το «Αχλάδι» διαγράφηκε οριστικά.'),'');
+ },
+ backup(k){
+  const docs=t=>fi('folder','Σημαντικά','',`data-t="${t}"`)+fi('folder','Σχολικά','','data-t="x"')+fi('text','Λίστα','','data-t="x"');
+  const base={path:['Έγγραφα'],sel:'docs',count:3,ext:1};
+  if(k===0)return D(expl({...base,items:docs('file')}));
+  if(k===1)return D(expl({...base,items:docs('x').replace('class="fi"','class="fi sel"'),over:CM([['Άνοιγμα'],['Αντιγραφή','copy','copy'],['Αποκοπή','x','cut'],['Διαγραφή','x','trash']],'left:16%;top:70px')}));
+  if(k===2)return D(expl({...base,lt:{f:'ext'},items:docs('x'),over:toast('Αντιγράφηκε: Σημαντικά')}));
+  const fbase={path:['Εξωτερικός δίσκος (F:)'],sel:'f',ext:1};
+  const old=fi('folder','Παλιά αντίγραφα','','data-t="x"');
+  if(k===3)return D(expl({...fbase,count:1,area:'area',items:old}));
+  if(k===4)return D(expl({...fbase,count:1,items:old,over:CM([['Προβολή'],['Επικόλληση','paste','paste'],['Νέος φάκελος']],'left:34%;top:60px')}));
+  return D(expl({...fbase,count:2,items:old+fi('folder','Σημαντικά'),over:toast('Το αντίγραφο ασφαλείας είναι έτοιμο!')}));
+ },
+ saveimg(k){
+  const imgT=k===0?'img':'x';
+  const page=`<div class="web"><div class="wtabs"><span class="wtab">${ic('browser')} Ζώα της Ελλάδας</span></div><div class="waddr"><span>←</span><span>→</span><span>⟳</span><div>https://zoa.example.gr/gata</div></div><div class="wpage"><h3 style="font-size:20px;color:#1b1b1b;margin-bottom:6px">Η γάτα</h3><p style="margin:0 0 8px;color:#3a3f58;font-size:15px">Η γάτα είναι ένα αγαπημένο κατοικίδιο ζώο.</p><div class="wimg" data-t="${imgT}">${ic('pic','cat')}</div><small style="color:#7d8098">Εικόνα για το σχολείο</small></div></div>`;
+  let over='';
+  if(k===1)over=CM([['Άνοιγμα εικόνας σε νέα καρτέλα'],['Αποθήκευση εικόνας ως…','saveas'],['Αντιγραφή εικόνας']],'left:40%;top:150px');
+  if(k>=5)return D(expl({path:['Εικόνες'],sel:'pics',count:3,items:fi('image','Γάτα','cat|jpg')+FRUIT.slice(0,2).map(([i,n,p])=>fi(i,n,p)).join(''),over:toast('Η εικόνα αποθηκεύτηκε στις «Εικόνες»!')}),'folder');
+  let dlg='';
+  if(k>=2)dlg=fileDlg2({title:'Αποθήκευση ως',path:k===2?['Λήψεις']:['Εικόνες'],navT:{pics:k===2?'pics':'x'},navSel:k===2?'':'pics',items:k===2?fi('image','Πάπια','sun|jpg'):FRUIT.slice(0,2).map(([i,n,p])=>fi(i,n,p)).join(''),name:k>=4?'Γάτα':'',ph:'gata_01',chips:k===3?['Γάτα','Σκύλος','Εικόνα'].map(n=>`<button class="chip" data-t="${n==='Γάτα'?'name':'x'}">${n}</button>`).join(''):'',typeLbl:'Τύπος:',type:'Εικόνα JPEG',ok:'Αποθήκευση',okT:k===4?'ok':'x'});
+  return D(`<div style="position:relative">${page}${over}</div>${dlg}`,'web');
+ },
+ attach(k){
+  const att=k>=3?`<div class="attc">${ic('pres')} Ολυμπιακοί αγώνες.odp <small>(2 MB)</small></div>`:'';
+  const mail=`<div class="win"><div class="tb"><span class="ti">${ic('mail')}</span><span>Νέο μήνυμα</span><span class="ctl"><span>—</span><span>☐</span><span>✕</span></span></div><div class="mailf"><div><span>Προς:</span><b>daskala@example.gr</b></div><div><span>Θέμα:</span><b>Ολυμπιακοί αγώνες</b></div></div><div style="padding:12px 14px;background:#fff;color:#1b1b1b;min-height:70px">Καλησπέρα κυρία! Σας στέλνω την παρουσίασή μας.</div>${att}<div class="mailb"><button class="b p" data-t="${k===3?'send':'x'}">Αποστολή</button><button class="b" data-t="${k===0?'att':'x'}">📎 Προσθήκη συνημμένου</button></div></div>`;
+  if(k>=4)return D(`<div class="win" style="max-width:420px"><div class="tb"><span class="ti">${ic('mail')}</span><span>Ταχυδρομείο</span><span class="ctl"><span>✕</span></span></div><div style="padding:24px;background:#fff;color:#1b1b1b;text-align:center;font-size:18px">✔ Το μήνυμα στάλθηκε μαζί με το συνημμένο!</div></div>`,'mail');
+  let dlg='';
+  if(k===1||k===2){
+   const files=[['pres','Ολυμπιακοί αγώνες','','file'],['text','Ιστορία','','x'],['image','Μήλο','apple|jpg','x']];
+   dlg=fileDlg2({title:'Άνοιγμα',path:['Έγγραφα'],navSel:'docs',navT:{},items:files.map(([i,n,p,t])=>fi(i,n,p,`data-t="${k===1?t:'x'}"`).replace('class="fi"',k===2&&t==='file'?'class="fi sel"':'class="fi"')).join(''),name:k===2?'Ολυμπιακοί αγώνες':'',typeLbl:'Τύπος:',type:'Όλα τα αρχεία',ok:'Άνοιγμα',okT:k===2?'ok':'x'});
+  }
+  return D(mail+dlg,'mail');
+ }
+};
+function fileDlg2(o){
+ const it=(k,i,n)=>`<button class="ni ${o.navSel===k?'on':''}" data-t="${o.navT[k]||'x'}"><span>${ic(i)}</span><span>${n}</span></button>`;
+ const nav=`<div class="fnav"><div class="h">Γρήγορη πρόσβαση</div>${it('desk','folder','Επιφάνεια εργασίας')}${it('docs','folder','Έγγραφα')}${it('pics','folder','Εικόνες')}${it('dl','folder','Λήψεις')}<div class="h">Αυτός ο υπολογιστής</div>${it('c','disk','Τοπικός δίσκος (C:)')}</div>`;
+ const path=o.path.map((p,i)=>`<span>${p}</span>${i<o.path.length-1?'<span style="color:#9a9a9a">›</span>':''}`).join('');
+ return `<div class="win fd"><div class="tb"><span class="ti">${ic('folder')}</span><span>${o.title}</span><span class="ctl"><span>✕</span></span></div>
+ <div class="fbar"><span class="nb">←</span><span class="nb">→</span><div class="addr"><span style="width:18px;flex:none">${ic('folder')}</span>${path}</div><div class="srch">🔍 Αναζήτηση</div></div>
+ <div class="fbody">${nav}<div class="main">${o.items}</div></div>
+ <div class="foot"><span>Όνομα αρχείου:</span><div class="inp">${o.name||'<span style="color:#9a9a9a">'+(o.ph||'')+'</span>'}</div>${o.chips?`<span></span><div class="chips" style="margin:0">${o.chips}</div>`:''}<span>${o.typeLbl}</span><div class="sel2"><span>${o.type}</span><span>⌄</span></div><div class="btns"><button class="b p" data-t="${o.okT}">${o.ok}</button><button class="b" data-t="x">Ακύρωση</button></div></div></div>`;
+}
+
+/* ---------- κατάσταση ---------- */
+let prog={};
+try{prog=JSON.parse(localStorage.getItem('arxeia-d-prog')||'{}')}catch(e){}
+const S={v:'home',l:0,ph:'th',pg:0,ex:0,q:0,score:0,step:0,sim:{},sel:null,placed:[],ans:null};
+const app=document.getElementById('app');
+const coarse=matchMedia('(pointer:coarse)').matches;
+let fz=1;
+const save=()=>{try{localStorage.setItem('arxeia-d-prog',JSON.stringify(prog))}catch(e){}};
+const starStr=n=>[0,1,2].map(i=>i<n?'★':'<span class="off">★</span>').join('');
+
+/* ---------- ήχος & φωνή ---------- */
+let ac;
+function beep(){}
+const canSpeak=false;
+function speak(){}
+const sayBox=t=>`<div class="say"><p>${t}</p>${canSpeak?`<button class="spk" data-say="${t.replace(/"/g,'&quot;')}" aria-label="Άκουσε">${spk}</button>`:''}</div>`;
+
+/* ---------- σελίδες ---------- */
+function home(){
+ const n=Object.keys(prog).length;
+ app.innerHTML=`<div class="prog"><span>Η πρόοδός μου</span><span>${n} από ${L.length} μαθήματα</span></div><div class="bar"><i style="width:${n/L.length*100}%"></i></div>
+ <div class="grid">${L.map((l,i)=>`<button class="lc" data-go="${i}"><span class="ico" style="--c:var(${['--peach','--butter','--mint','--lilac','--hd'][i]})">${ic(...l.i)}</span><span><span class="num">Μάθημα ${i+1}</span><h3>${l.t}</h3><small>${l.d}</small><span class="stars">${starStr(prog[i]||0)}</span></span></button>`).join('')}</div>`;
+}
+function tabs(l){
+ const ph=S.ph,done=x=>({th:['ex','test','end'],ex:['test','end'],test:['end']}[x]||[]).includes(ph);
+ const t=[['th','Θεωρία',ph==='th'?`σελίδα ${S.pg+1} από ${l.th.length}`:`${l.th.length} σελίδες`],['ex','Ασκήσεις',ph==='ex'?`άσκηση ${S.ex+1} από ${l.ex.length}`:`${l.ex.length} ασκήσεις`],['test','Τεστ',ph==='test'?`ερώτηση ${S.q+1} από 3`:'3 ερωτήσεις']];
+ return `<div class="tabs" role="tablist">${t.map(([k,a,b])=>`<button class="tab ${ph===k||(k==='test'&&ph==='end')?'on':''}" data-ph="${k}" role="tab" aria-selected="${ph===k}"><b>${a}</b>${b}</button>`).join('')}</div>`;
+}
+function lesson(){
+ const l=L[S.l];let body='';
+ if(S.ph==='th'){
+  const p=l.th[S.pg];
+  body=`<h2 style="font-size:24px;margin-bottom:14px">${p.h}</h2><div class="theory ${p.wide?'wide':''}"><div class="pic">${p.pic()}</div><div class="txt">${sayBox(p.p[0])}${p.p.slice(1).map(x=>`<p>${x}</p>`).join('')}${p.tip?`<div class="tip">${p.tip}</div>`:''}</div></div>
+  <div class="nav">${S.pg>0?'<button class="btn ghost" data-a="prev">← Πίσω</button>':''}<button class="btn" data-a="next">${S.pg<l.th.length-1?'Επόμενο →':'Πάμε στις ασκήσεις →'}</button></div>`;
+ }else if(S.ph==='ex'){
+  body=exercise(l.ex[S.ex],S.ex===l.ex.length-1);
+ }else if(S.ph==='test'){
+  const q=l.q[S.q];
+  body=`<div class="qn">Ερώτηση ${S.q+1} από 3</div>${sayBox(q.q)}${q.ic?`<div class="pic" style="min-height:0;margin-bottom:14px"><span class="fi big">${ic(q.ic,q.icp)}</span></div>`:''}
+  <div class="opts">${q.o.map((o,i)=>`<button class="opt ${S.ans!==null?(o[2]?'ok':S.ans===i?'no':''):''}" data-q="${i}" ${S.ans!==null?'disabled':''}>${o[0]?ic(o[0],o[3]):''}${o[1]?`<span>${o[1]}</span>`:''}</button>`).join('')}</div>
+  <div class="msg ${S.ans===null?'':l.q[S.q].o[S.ans][2]?'good':'bad'}">${S.ans===null?'':l.q[S.q].o[S.ans][2]?'Μπράβο, σωστά!':'Όχι αυτό. Η σωστή απάντηση είναι η πράσινη.'}</div>
+  <div class="nav">${S.ans!==null?`<button class="btn" data-a="nq">${S.q<2?'Επόμενη ερώτηση →':'Τέλος →'}</button>`:''}</div>`;
+ }else{
+  const st=Math.max(1,S.score);
+  body=`<div class="end"><div class="big">${starStr(st)}</div><h2 style="margin:10px 0">${S.score===3?'Τέλεια! Τα βρήκες όλα!':S.score===2?'Πολύ ωραία!':'Καλή προσπάθεια!'}</h2><p>Βρήκες ${S.score} από 3 σωστές απαντήσεις.</p>
+  <div class="nav" style="justify-content:center">${S.score<3?'<button class="btn ghost" data-a="retest">Ξανά το τεστ</button>':''}${S.l<L.length-1?'<button class="btn" data-a="nextl">Επόμενο μάθημα →</button>':''}<button class="btn ghost" data-a="home">Όλα τα μαθήματα</button></div></div>`;
+ }
+ app.innerHTML=`<div class="top"><button class="back" data-a="home">← Μαθήματα</button><h2>${S.l+1}. ${l.t}</h2></div>${tabs(l)}<div class="box">${body}</div>`;
+}
+function exercise(e,last){
+ let inner='',done=false;
+ if(e.k==='pick'){
+  done=S.ans!==null&&e.o[S.ans][2];
+  inner=`<div class="opts">${e.o.map((o,i)=>`<button class="opt ${S.ans===i?(o[2]?'ok':'no'):''}" data-p="${i}">${o[0]?ic(o[0],o[3]):''}${o[1]?`<span>${o[1]}</span>`:''}</button>`).join('')}</div>`;
+ }else if(e.k==='sort'){
+  done=S.placed.length===e.it.length;
+  const card=(it,i,extra='')=>`<button class="fi ${it[0]?'':'wide'} ${S.sel===i?'sel':''}" data-s="${i}" ${extra} aria-label="${it[1]||'ζωγραφιά'}">${it[0]?ic(it[0],it[2]):''}${it[1]?`<span>${it[1]}</span>`:''}</button>`;
+  inner=`<div class="pool" id="pool">${e.it.map((it,i)=>S.placed.includes(i)?'':card(it,i)).join('')||'<span style="align-self:center">Όλα στη θέση τους! ✔</span>'}</div>
+  <div class="bins" style="--t:${e.b.length===4?4:e.b.length};--m:${e.b.length===4?2:e.b.length}">${e.b.map((b,j)=>`<div class="bin" data-b="${j}" role="button" tabindex="0"><h3>${b[0]?ic(b[0],b[2]):''}${b[1]}</h3><div class="in">${e.it.map((it,i)=>S.placed.includes(i)&&it[3]===j?`<span class="fi ${it[0]?'':'wide'}">${it[0]?ic(it[0],it[2]):''}${it[1]?`<span>${it[1]}</span>`:''}</span>`:'').join('')}</div></div>`).join('')}</div>`;
+ }else{
+  done=S.step>=e.st.length;
+  inner=`<div class="steps"><b>Τι κάνεις, με τη σειρά:</b><ol>${e.st.map((s,i)=>`<li class="${i<S.step?'done':i===S.step?'now':''}">${s}</li>`).join('')}</ol></div><div id="sim">${SIM[e.id](S.step,S.sim)}</div>
+  ${done?'':'<div style="text-align:end;margin-top:8px"><button class="btn ghost" data-a="reset" style="font-size:16px">↺ Από την αρχή</button></div>'}`;
+ }
+ const msg=S.msg||'';
+ return `<div class="qn">Άσκηση ${S.ex+1}</div><h2 style="font-size:24px;margin-bottom:12px">${e.h}</h2>${sayBox(e.say)}${inner}
+ <div class="msg ${done?'good':S.bad?'bad':''}">${done?'Μπράβο! Τα κατάφερες!':msg}</div>
+ <div class="nav">${S.ex>0?'<button class="btn ghost" data-a="prev">← Προηγούμενη άσκηση</button>':''}<button class="btn ${done?'':'ghost'}" data-a="next">${last?'Πάμε στο τεστ →':'Επόμενη άσκηση →'}</button></div>`;
+}
+function render(){(S.v==='home'?home:lesson)();if(S.sim&&S.sim.sel)document.querySelector(`#sim .fi[data-t="${S.sim.sel}"]`)?.classList.add('sel');snap()}
+function resetEx(){S.step=0;S.sim={};S.sel=null;S.placed=[];S.ans=null;S.msg='';S.bad=false}
+function wrong(el,t){S.msg=t||'Όχι εκεί. Δοκίμασε ξανά!';S.bad=true;beep(false);render();const b=document.querySelector('.box');b&&b.classList.add('wrong')}
+
+app.addEventListener('click',ev=>{
+ const el=ev.target.closest('button,[data-t],[data-b]');if(!el)return;
+ const d=el.dataset,l=L[S.l];
+ if(d.say!==undefined){speak(d.say);return}
+ if(d.z){fz=Math.min(1.5,Math.max(.7,fz+(+d.z)*.2));app.style.setProperty('--fz',fz);return}
+ if(d.go!==undefined){S.v='lesson';S.l=+d.go;S.ph='th';S.pg=0;S.ex=0;S.q=0;S.score=0;resetEx();render();scrollTo(0,0);return}
+ if(d.ph){S.ph=d.ph;S.pg=0;S.ex=0;S.q=0;S.score=0;resetEx();render();return}
+ if(d.a){
+  const a=d.a;
+  if(a==='home'){S.v='home';render();return}
+  if(a==='next'){
+   if(S.ph==='th'){if(S.pg<l.th.length-1)S.pg++;else{S.ph='ex';S.ex=0;resetEx()}}
+   else if(S.ph==='ex'){if(S.ex<l.ex.length-1){S.ex++;resetEx()}else{S.ph='test';S.q=0;S.score=0;resetEx()}}
+  }
+  if(a==='prev'){
+   if(S.ph==='th')S.pg=Math.max(0,S.pg-1);
+   else if(S.ph==='ex'&&S.ex>0){S.ex--;resetEx()}
+  }
+  if(a==='reset')resetEx();
+  if(a==='nq'){if(S.q<2){S.q++;S.ans=null}else{S.ph='end';prog[S.l]=Math.max(prog[S.l]||0,Math.max(1,S.score));save()}}
+  if(a==='retest'){S.ph='test';S.q=0;S.score=0;S.ans=null}
+  if(a==='nextl'){S.l++;S.ph='th';S.pg=0;S.ex=0;resetEx()}
+  render();if(['next','nextl','nq','prev'].includes(a))document.querySelector('.box')?.scrollIntoView({block:'nearest'});return;
+ }
+ if(d.q!==undefined&&S.ans===null){S.ans=+d.q;const ok=!!l.q[S.q].o[S.ans][2];if(ok)S.score++;beep(ok);render();return}
+ const e=l.ex[S.ex];
+ if(S.ph!=='ex')return;
+ if(d.p!==undefined){S.ans=+d.p;if(e.o[S.ans][2]){S.msg='';S.bad=false;beep(true);render()}else wrong(el,e.no||'Όχι αυτό. Ψάξε ξανά!');return}
+ if(d.s!==undefined){S.sel=+d.s;S.msg='Τώρα πάτα το σωστό κουτί.';S.bad=false;render();return}
+ if(d.b!==undefined){
+  if(S.sel===null){S.msg='Πρώτα πάτα ένα εικονίδιο από πάνω.';S.bad=false;render();return}
+  if(e.it[S.sel][3]===+d.b){S.placed.push(S.sel);S.sel=null;S.msg='Σωστά!';S.bad=false;beep(true);render()}else{S.sel=null;wrong(el,'Όχι σε αυτό το κουτί. Δοκίμασε ξανά!')}
+  return;
+ }
+ if(d.t!==undefined&&e.k==='sim'){
+  const want=e.w,t=d.t,w=want[S.step]||'';
+  if(w.startsWith('rc:')){
+   const n=w.slice(3);
+   if(t===n&&coarse){S.step++;S.msg='';S.bad=false;render()}
+   else if(t===n){S.msg='Αυτό ήταν αριστερό κλικ. Πάτα το <b>δεξί</b> κουμπί του ποντικιού!';S.bad=true;render()}
+   else wrong(el);
+   return;
+  }
+  if(w.startsWith('dbl:')){
+   const n=w.slice(4);
+   if(t!==n){wrong(el);return}
+   const now=Date.now();
+   if(S.sim.lt===n&&now-S.sim.lts<900){S.sim.lt=null;S.sim.sel=null;S.step++;S.msg='';S.bad=false;beep(true);render()}
+   else{S.sim.lt=n;S.sim.lts=now;S.sim.sel=n;S.msg='Ένα κλικ το επιλέγει. Για να ανοίξει, κάνε <b>δύο κλικ γρήγορα</b>!';S.bad=false;render()}
+   return;
+  }
+  if(t===w){S.step++;S.sim.sel=el.classList.contains('fi')?t:null;S.msg='';S.bad=false;beep(true);render()}else wrong(el);
+ }
+});
+app.addEventListener('contextmenu',ev=>{
+ const sim=ev.target.closest('#sim');if(!sim||S.ph!=='ex')return;
+ ev.preventDefault();
+ const e=L[S.l].ex[S.ex];if(e.k!=='sim')return;
+ const el=ev.target.closest('[data-t]'),w=e.w[S.step]||'';
+ if(el&&w==='rc:'+el.dataset.t){S.step++;S.msg='';S.bad=false;render()}
+ else wrong(sim,w.startsWith('rc:')?'Κάνε δεξί κλικ σε ένα άδειο σημείο της δεξιάς στήλης.':'Εδώ χρειάζεται αριστερό κλικ.');
+});
+document.addEventListener('keydown',ev=>{if(ev.key==='Delete'&&S.v==='lesson'&&S.ph==='ex'){const e=L[S.l].ex[S.ex];if(e.k==='sim'&&e.w[S.step]==='delkey'){ev.preventDefault();S.step++;S.msg='';S.bad=false;render()}}});
+app.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&ev.target.dataset.b!==undefined)ev.target.click()});
+
+/* ---------- κράτημα κατάστασης σε αναδημοσίευση ---------- */
+function snap(){window.claude?.hot?.snapshot?.(()=>({S:{...S,sim:{...S.sim}}}))}
+function start(d){if(d&&d.S)Object.assign(S,d.S);render()}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
